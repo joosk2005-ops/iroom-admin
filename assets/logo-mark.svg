@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke="#c6a463" stroke-linecap="square" stroke-linejoin="miter">
+  <!-- 이룸 마크 "계단과 달": ㄹ 계단, ㅣ·ㅡ 받침, ㅇ 달, 한쪽이 열린 ㅁ 테두리 -->
+  <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+  <g stroke-width="2.6">
+    <path d="M10 54h12V44h12V34h12V24"/>
+    <path d="M46 24v30H10"/>
+    <circle cx="54" cy="10" r="5.5"/>
+  </g>
+</svg>

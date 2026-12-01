@@ -1,0 +1,6 @@
+# GitHub Pages: 작업용 파일은 사이트에 올리지 않음
+exclude:
+  - src
+  - build.ps1
+  - logo-preview.html
+  - README.md

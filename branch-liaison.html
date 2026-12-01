@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>지점 · 연락사무소 설치 | 행정사사무소 이룸</title>
+  <meta name="description" content="외국법인의 국내지점(영업소)과 연락사무소의 차이, 설치신고부터 등기·사업자등록·고유번호 등록까지 설치 절차를 안내합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sub.css" />
+</head>
+<body class="is-sub">
+  <!-- 이룸 마크: 계단과 달 (assets/logo-mark.svg 와 동일) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="iroom-mark" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="행정사사무소 이룸 홈">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>행정사사무소 이룸</strong>
+          <small>IROOM ADMINISTRATIVE OFFICE</small>
+        </span>
+      </a>
+
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li class="has-sub"><a href="/#investment">외국인투자·외환</a>
+            <ul class="sub">
+              <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+              <li><a href="/branch-liaison">지점 · 연락사무소 설치</a></li>
+              <li><a href="/investor-visa">투자 · 주재원 비자 (D-8 · D-7)</a></li>
+              <li><a href="/investment-immigration">투자이민 (공익 · 부동산)</a></li>
+              <li><a href="/foreign-exchange">외국환거래 신고 · 위규신고</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#animal">동물인허가</a>
+            <ul class="sub">
+              <li><a href="/animal-quasi-drug">동물용 의약외품 · 의료기기</a></li>
+              <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+              <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+              <li><a href="/animal-welfare">동물복지인증</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#immigration">출입국·비자</a>
+            <ul class="sub">
+              <li><a href="/visa-work">취업비자 (E-7 · E-6 · F-2-R)</a></li>
+              <li><a href="/visa-marriage">결혼비자 (F-6) · 혼인귀화</a></li>
+              <li><a href="/visa-residence">거주 · 영주권 (F-2 · F-5)</a></li>
+              <li><a href="/visa-overseas-korean">재외동포 (F-4) · 국적</a></li>
+              <li><a href="/visa-violation">사범심사 · 행정심판</a></li>
+              <li><a href="/visa-usa">미국비자</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#healthcare">의료·요양</a>
+            <ul class="sub">
+              <li><a href="/medical-corporation">의료법인 설립</a></li>
+              <li><a href="/medical-device">의료기기 제조 · 수입 · GMP</a></li>
+              <li><a href="/kahf">KAHF 인증 (외국인환자 유치의료기관)</a></li>
+              <li><a href="/foreign-patient">외국인환자유치업 등록</a></li>
+              <li><a href="/elderly-care">방문요양 · 주야간보호 · 요양원</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#welfare">보훈·복지</a>
+            <ul class="sub">
+              <li><a href="/national-merit">국가유공자 등록</a></li>
+              <li><a href="/veterans-review">보훈심사 · 이의신청</a></li>
+              <li><a href="/national-cemetery">국립묘지 안장</a></li>
+              <li><a href="/disability-registration">장애인 등록</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#corporate">법인행정</a>
+            <ul class="sub">
+              <li><a href="/g2b-registration">나라장터 입찰참가자격 등록</a></li>
+              <li><a href="/direct-production">직접생산확인 · 중기 경쟁제품</a></li>
+              <li><a href="/excellent-product">우수조달물품 · 혁신제품 · MAS</a></li>
+              <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+              <li><a href="/rnd-lab">기업부설연구소 · 연구전담부서</a></li>
+              <li><a href="/social-enterprise">여성기업 · 장애인기업 · 사회적기업</a></li>
+              <li><a href="/sobujang-root">소부장 전문기업 · 뿌리기업</a></li>
+              <li><a href="/iso-certification">ISO 인증</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__util">
+        <div class="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            KR
+          </button>
+          <ul class="lang__list">
+            <li><a href="/" aria-current="true">한국어</a></li>
+            <li><a href="https://en.koreavisaguide.com/">English</a></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn btn--line-gold btn--sm header__cta">무료상담 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <ul class="drawer__menu">
+        <li><a href="/introduction">사무소 소개</a></li>
+      </ul>
+      <div class="drawer__groups"></div>
+      <ul class="drawer__menu">
+        <li><a href="/introduction#location">찾아오시는 길</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--block">무료상담 신청</a>
+      <a href="tel:+821025181363" class="drawer__tel">tel. 010-2518-1363</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ SUB HERO ============ -->
+    <section class="sub-hero" id="top">
+      <svg class="sub-hero__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#iroom-mark"/></svg>
+      <div class="container">
+        <ol class="crumb" aria-label="현재 위치">
+          <li><a href="/">홈</a></li>
+          <li><a href="/#investment">외국인투자·외환</a></li>
+          <li aria-current="page">지점 · 연락사무소 설치</li>
+        </ol>
+        <p class="eyebrow eyebrow--light reveal">BRANCH &amp; LIAISON OFFICE</p>
+        <h1 class="sub-hero__title reveal">지점 · 연락사무소 설치</h1>
+        <p class="sub-hero__lead reveal">한국에 자회사를 세우지 않고, 본사의 일부로 진출하는 방법입니다. 영업을 할지, 시장조사·연락 업무만 할지에 따라 지점과 연락사무소 중 알맞은 형태를 골라 설치신고부터 진행합니다.</p>
+        <div class="sub-hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="#process" class="btn btn--ghost">설치 절차 보기</a>
+        </div>
+        <ul class="facts reveal">
+          <li><span>LEGAL BASIS</span><strong>외국환거래법</strong><small>외국기업 국내지사 설치신고</small></li>
+          <li><span>MIN. CAPITAL</span><strong>제한 없음</strong><small>지점 · 연락사무소 모두</small></li>
+          <li><span>PROCESS</span><strong>지점 3단계 · 연락사무소 2단계</strong><small>설치신고부터 등록까지</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORY NAV ============ -->
+    <nav class="subnav" aria-label="외국인투자·외환 업무">
+      <div class="container">
+        <ul>
+          <li class="subnav__label">INVESTMENT</li>
+          <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+          <li><a href="/branch-liaison" aria-current="page">지점 · 연락사무소 설치</a></li>
+          <li><a href="/investor-visa">투자 · 주재원 비자</a></li>
+          <li><a href="/investment-immigration">투자이민</a></li>
+          <li><a href="/foreign-exchange">외국환거래 신고</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ============ DOCUMENT ============ -->
+    <div class="doc">
+      <div class="container doc__grid">
+        <aside class="toc" aria-label="이 페이지의 목차">
+          <p>CONTENTS</p>
+          <ol>
+            <li><a href="#types">지점과 연락사무소</a></li>
+            <li><a href="#compare">자회사와 비교</a></li>
+            <li><a href="#process">설치 절차</a></li>
+            <li><a href="#choose">어떤 형태가 맞을까</a></li>
+            <li><a href="#related">함께 보면 좋은 업무</a></li>
+          </ol>
+          <a href="#contact" class="btn btn--dark">상담 신청 <span aria-hidden="true">→</span></a>
+        </aside>
+
+        <div class="doc__body">
+          <!-- 01 -->
+          <section class="block" id="types">
+            <div class="block__head">
+              <p class="eyebrow">01 — OVERVIEW</p>
+              <h2 class="block__title reveal">지점과 연락사무소, 무엇이 다른가요?</h2>
+              <p class="block__desc">둘 다 「외국환거래법」에 따라 설치하는 외국법인의 국내 거점이며, 본사와 같은 인격체로 취급됩니다. 가장 큰 차이는 <b>한국에서 영업활동을 할 수 있는지</b>입니다.</p>
+            </div>
+            <div class="types types--2">
+              <article class="type type--main reveal">
+                <p class="type__en">BRANCH</p>
+                <h3>지점 (영업소)</h3>
+                <p>본사와 같은 업무로 한국에서 영업하고 수익을 낼 수 있습니다. 자본금은 필요 없지만 법인등기가 필요합니다.</p>
+                <ul class="type__keys">
+                  <li><span>영업활동</span><strong class="ok">가능 (본사와 동일 업무)</strong></li>
+                  <li><span>법인등기</span><strong>필요</strong></li>
+                  <li><span>사업자 번호</span><strong>사업자등록</strong></li>
+                  <li><span>납세 범위</span><strong>국내원천소득</strong></li>
+                </ul>
+              </article>
+              <article class="type reveal">
+                <p class="type__en">LIAISON OFFICE</p>
+                <h3>연락사무소</h3>
+                <p>업무연락, 시장조사, 연구활동 같은 비영업 활동만 할 수 있습니다. 등기 없이 설치신고 후 고유번호만 받으면 됩니다.</p>
+                <ul class="type__keys">
+                  <li><span>영업활동</span><strong class="no">불가 (수익 창출 불가)</strong></li>
+                  <li><span>법인등기</span><strong>불필요</strong></li>
+                  <li><span>사업자 번호</span><strong>고유번호 등록</strong></li>
+                  <li><span>법인세</span><strong>납부의무 없음</strong></li>
+                </ul>
+              </article>
+            </div>
+          </section>
+
+          <!-- 02 -->
+          <section class="block" id="compare">
+            <div class="block__head">
+              <p class="eyebrow">02 — COMPARISON</p>
+              <h2 class="block__title reveal">자회사(외국인투자기업)와 비교</h2>
+              <p class="block__desc">지점·연락사무소는 본사에 속하기 때문에 법적 책임이 본사까지 미칩니다. 독립된 한국 법인이 필요하다면 외국인투자법인 설립을 검토하세요.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="table">
+                <thead>
+                  <tr><th scope="col">구분</th><th scope="col">지점</th><th scope="col">연락사무소</th><th scope="col">외국인투자기업</th></tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">근거 법령</th><td class="hl">외국환거래법</td><td class="hl">외국환거래법</td><td>외국인투자 촉진법</td></tr>
+                  <tr><th scope="row">법인 성격</th><td class="hl">외국법인</td><td class="hl">외국법인</td><td>국내법인</td></tr>
+                  <tr><th scope="row">상호</th><td class="hl">본사와 같은 상호만</td><td class="hl">본사와 같은 상호만</td><td>제한 없음</td></tr>
+                  <tr><th scope="row">영업 범위</th><td class="hl">본사 업무와 같아야 함</td><td class="hl">수익 창출 불가, 연락 업무만</td><td>제한 없음</td></tr>
+                  <tr><th scope="row">최소 자본금</th><td class="hl">없음</td><td class="hl">없음</td><td>1억 원</td></tr>
+                  <tr><th scope="row">법적 책임</th><td class="hl">본사까지 확대</td><td class="hl">본사까지 확대</td><td>현지법인에만 귀속</td></tr>
+                  <tr><th scope="row">국내 차입</th><td class="hl">거의 불가능</td><td class="hl">불가능</td><td>신용도에 따라 가능</td></tr>
+                  <tr><th scope="row">회계</th><td class="hl">장부 기록, 외부감사 의무 없음</td><td class="hl">장부기록 의무 없음</td><td>장부 기록, 요건 시 외부감사</td></tr>
+                  <tr><th scope="row">세제 혜택</th><td class="hl">없음</td><td class="hl">없음</td><td>조세특례제한법상 혜택</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="note">※ 출처: KOTRA 인베스트코리아 「외국인의 국내사업 진출방법」</p>
+          </section>
+
+          <!-- 03 -->
+          <section class="block" id="process">
+            <div class="block__head">
+              <p class="eyebrow">03 — PROCESS</p>
+              <h2 class="block__title reveal">설치 절차</h2>
+              <p class="block__desc">두 형태 모두 <b>외국기업 국내지사 설치신고</b>로 시작합니다. 지점은 이후 등기와 사업자등록을, 연락사무소는 고유번호 등록을 거칩니다.</p>
+            </div>
+            <div class="paths">
+              <div class="path path--dark reveal">
+                <p class="path__en">BRANCH · 3 STEPS</p>
+                <h3>지점</h3>
+                <ol>
+                  <li><span>01</span><div><strong>국내지사 설치신고</strong><p>외국환거래법에 따라 외국환은행에 설치신고</p></div></li>
+                  <li><span>02</span><div><strong>법인(지점) 등기</strong><p>외국회사 국내 영업소로 등기</p></div></li>
+                  <li><span>03</span><div><strong>사업자등록</strong><p>관할 세무서에 사업자등록</p></div></li>
+                </ol>
+              </div>
+              <div class="path reveal">
+                <p class="path__en">LIAISON OFFICE · 2 STEPS</p>
+                <h3>연락사무소</h3>
+                <ol>
+                  <li><span>01</span><div><strong>국내지사 설치신고</strong><p>외국환거래법에 따라 외국환은행에 설치신고</p></div></li>
+                  <li><span>02</span><div><strong>고유번호 등록</strong><p>등기 없이 관할 세무서에서 고유번호 발급</p></div></li>
+                </ol>
+              </div>
+            </div>
+            <p class="note">※ 업종에 따라 별도 인허가가 필요할 수 있고, 제출 서류는 본사 국가와 업종에 따라 달라집니다. 해외 서류는 아포스티유 또는 영사확인이 필요하며, 사전상담에서 목록을 정리해 드립니다.</p>
+          </section>
+
+          <!-- 04 -->
+          <section class="block" id="choose">
+            <div class="block__head">
+              <p class="eyebrow">04 — WHICH ONE</p>
+              <h2 class="block__title reveal">어떤 형태가 맞을까요?</h2>
+            </div>
+            <ul class="checks reveal">
+              <li class="checks__title">이런 경우 — 연락사무소</li>
+              <li>본격 진출 전 한국 시장을 조사하고 싶을 때</li>
+              <li>본사와 국내 거래처 사이의 연락 창구가 필요할 때</li>
+            </ul>
+            <ul class="checks reveal">
+              <li class="checks__title">이런 경우 — 지점</li>
+              <li>자본금 없이 본사 업무 그대로 한국에서 영업할 때</li>
+              <li>본사가 직접 책임지는 구조로 운영할 때</li>
+            </ul>
+            <ul class="checks reveal">
+              <li class="checks__title">이런 경우 — 외국인투자법인</li>
+              <li>독립된 한국 법인으로 책임을 분리하고 싶을 때</li>
+              <li>외국인투자기업 세제 혜택이나 D-8 비자가 필요할 때</li>
+            </ul>
+            <p class="alert">본사 직원을 한국에 파견하려면 <b>D-7 주재원 비자</b>를 받아야 하며, 그 전에 지점 또는 연락사무소 설치가 먼저 끝나 있어야 합니다.</p>
+          </section>
+
+          <!-- 05 -->
+          <section class="block" id="related">
+            <div class="block__head">
+              <p class="eyebrow">05 — RELATED</p>
+              <h2 class="block__title reveal">함께 보면 좋은 업무</h2>
+            </div>
+            <div class="related">
+              <a href="/investor-visa" class="reveal">
+                <small>D-7 VISA</small>
+                <strong>주재원 비자 (D-7)</strong>
+                <p>지점·연락사무소에 본사 필수전문인력을 파견할 때 받는 비자입니다.</p>
+                <em>자세히 보기</em>
+              </a>
+              <a href="/fdi-establishment" class="reveal">
+                <small>SUBSIDIARY</small>
+                <strong>외국인투자법인 설립</strong>
+                <p>독립된 한국 법인이 필요하다면 1억원 이상 투자로 외국인투자기업을 세웁니다.</p>
+                <em>자세히 보기</em>
+              </a>
+              <a href="/foreign-exchange" class="reveal">
+                <small>FOREIGN EXCHANGE</small>
+                <strong>외국환거래 신고</strong>
+                <p>설치 이후 송금·부동산 취득 등 외국환거래 신고와 위규신고를 돕습니다.</p>
+                <em>자세히 보기</em>
+              </a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--light">FREE CONSULTATION</p>
+          <h2 class="cta__title reveal">지점과 연락사무소,<br />어느 쪽이 맞는지부터 함께 정하세요</h2>
+          <p class="cta__desc reveal">진출 목적과 예정 업무를 말씀해 주시면 알맞은 형태와 필요한 서류를 정리해 드립니다.</p>
+        </div>
+        <div class="cta__box reveal">
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <div class="messengers">
+            <a href="#" class="msg msg--kakao">KakaoTalk</a>
+            <a href="#" class="msg msg--wechat">WeChat</a>
+            <a href="#" class="msg msg--whatsapp">WhatsApp</a>
+            <a href="#" class="msg msg--line">LINE</a>
+          </div>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg></span>
+          <span class="logo__text"><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></span>
+        </a>
+        <ul class="footer__links">
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li><a href="/introduction#location">찾아오시는 길</a></li>
+          <li><a href="/#faq">자주 묻는 질문</a></li>
+          <li><a href="https://blog.naver.com/joosk2005">블로그</a></li>
+        </ul>
+      </div>
+      <dl class="footer__info">
+        <div><dt>상호명</dt><dd>행정사사무소 이룸</dd></div>
+        <div><dt>대표자</dt><dd>주상규</dd></div>
+        <div><dt>사업자등록번호</dt><dd>268-28-01900</dd></div>
+        <div><dt>행정사업무신고번호</dt><dd>383000020259</dd></div>
+        <div><dt>출입국민원 대행기관</dt><dd>25-AS-RG-013</dd></div>
+        <div><dt>연락처</dt><dd>010-2518-1363</dd></div>
+        <div><dt>이메일</dt><dd>joosk1363@gmail.com</dd></div>
+        <div class="full"><dt>주소</dt><dd>경기 안양시 동안구 시민대로 175 (비산동, 동안프라자빌딩) 311호</dd></div>
+      </dl>
+      <p class="footer__copy">© 행정사사무소 이룸. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <div class="floating">
+    <a href="#contact" class="floating__btn floating__btn--gold" aria-label="무료상담">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>무료상담</span>
+    </a>
+    <a href="#top" class="floating__btn" aria-label="맨 위로">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>TOP</span>
+    </a>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

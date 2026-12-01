@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>사무소 소개 | 행정사사무소 이룸</title>
+  <meta name="description" content="행정사사무소 이룸과 주상규 대표 행정사를 소개합니다. 법무부 출입국·외국인정책본부 출신 행정사가 외국인투자, 동물인허가, 출입국·비자, 의료·요양, 보훈·복지, 법인행정 업무를 직접 수행합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sub.css" />
+</head>
+<body class="is-sub">
+  <!-- 이룸 마크: 계단과 달 (assets/logo-mark.svg 와 동일) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="iroom-mark" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="행정사사무소 이룸 홈">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>행정사사무소 이룸</strong>
+          <small>IROOM ADMINISTRATIVE OFFICE</small>
+        </span>
+      </a>
+
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li class="has-sub"><a href="/#investment">외국인투자·외환</a>
+            <ul class="sub">
+              <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+              <li><a href="/branch-liaison">지점 · 연락사무소 설치</a></li>
+              <li><a href="/investor-visa">투자 · 주재원 비자 (D-8 · D-7)</a></li>
+              <li><a href="/investment-immigration">투자이민 (공익 · 부동산)</a></li>
+              <li><a href="/foreign-exchange">외국환거래 신고 · 위규신고</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#animal">동물인허가</a>
+            <ul class="sub">
+              <li><a href="/animal-quasi-drug">동물용 의약외품 · 의료기기</a></li>
+              <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+              <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+              <li><a href="/animal-welfare">동물복지인증</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#immigration">출입국·비자</a>
+            <ul class="sub">
+              <li><a href="/visa-work">취업비자 (E-7 · E-6 · F-2-R)</a></li>
+              <li><a href="/visa-marriage">결혼비자 (F-6) · 혼인귀화</a></li>
+              <li><a href="/visa-residence">거주 · 영주권 (F-2 · F-5)</a></li>
+              <li><a href="/visa-overseas-korean">재외동포 (F-4) · 국적</a></li>
+              <li><a href="/visa-violation">사범심사 · 행정심판</a></li>
+              <li><a href="/visa-usa">미국비자</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#healthcare">의료·요양</a>
+            <ul class="sub">
+              <li><a href="/medical-corporation">의료법인 설립</a></li>
+              <li><a href="/medical-device">의료기기 제조 · 수입 · GMP</a></li>
+              <li><a href="/kahf">KAHF 인증 (외국인환자 유치의료기관)</a></li>
+              <li><a href="/foreign-patient">외국인환자유치업 등록</a></li>
+              <li><a href="/elderly-care">방문요양 · 주야간보호 · 요양원</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#welfare">보훈·복지</a>
+            <ul class="sub">
+              <li><a href="/national-merit">국가유공자 등록</a></li>
+              <li><a href="/veterans-review">보훈심사 · 이의신청</a></li>
+              <li><a href="/national-cemetery">국립묘지 안장</a></li>
+              <li><a href="/disability-registration">장애인 등록</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#corporate">법인행정</a>
+            <ul class="sub">
+              <li><a href="/g2b-registration">나라장터 입찰참가자격 등록</a></li>
+              <li><a href="/direct-production">직접생산확인 · 중기 경쟁제품</a></li>
+              <li><a href="/excellent-product">우수조달물품 · 혁신제품 · MAS</a></li>
+              <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+              <li><a href="/rnd-lab">기업부설연구소 · 연구전담부서</a></li>
+              <li><a href="/social-enterprise">여성기업 · 장애인기업 · 사회적기업</a></li>
+              <li><a href="/sobujang-root">소부장 전문기업 · 뿌리기업</a></li>
+              <li><a href="/iso-certification">ISO 인증</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__util">
+        <div class="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            KR
+          </button>
+          <ul class="lang__list">
+            <li><a href="/" aria-current="true">한국어</a></li>
+            <li><a href="https://en.koreavisaguide.com/">English</a></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn btn--line-gold btn--sm header__cta">무료상담 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <ul class="drawer__menu">
+        <li><a href="/introduction">사무소 소개</a></li>
+      </ul>
+      <div class="drawer__groups"></div>
+      <ul class="drawer__menu">
+        <li><a href="/introduction#location">찾아오시는 길</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--block">무료상담 신청</a>
+      <a href="tel:+821025181363" class="drawer__tel">tel. 010-2518-1363</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="sub-hero" id="top">
+      <svg class="sub-hero__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#iroom-mark"/></svg>
+      <div class="container">
+        <ol class="crumb" aria-label="현재 위치">
+          <li><a href="/">홈</a></li>
+          <li aria-current="page">사무소 소개</li>
+        </ol>
+        <p class="eyebrow eyebrow--light reveal">ABOUT IROOM</p>
+        <h1 class="sub-hero__title reveal">복잡한 인허가,<br />이룸이 이뤄드립니다</h1>
+        <p class="sub-hero__lead reveal">행정사사무소 이룸은 법무부 출입국 · 외국인정책본부에서 일한 경험을 가진 행정사가 운영하는 사무소입니다. 외국인과 기업, 보훈 · 복지 대상자의 행정 절차를 처음 상담부터 결과 수령까지 직접 수행합니다.</p>
+        <div class="sub-hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="#ceo" class="btn btn--ghost">대표 행정사 소개</a>
+        </div>
+        <ul class="facts reveal">
+          <li><span>LICENSE</span><strong>제12회 일반행정사</strong><small>행정사업무신고 383000020259</small></li>
+          <li><span>IMMIGRATION</span><strong>법무부 출입국민원 대행기관</strong><small>25-AS-RG-013</small></li>
+          <li><span>OFFICE</span><strong>안양 범계역 도보 3분</strong><small>동안프라자빌딩 3층 311호</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="doc">
+      <div class="container doc__grid">
+        <aside class="toc" aria-label="이 페이지의 목차">
+          <p>CONTENTS</p>
+          <ol>
+            <li><a href="#greeting">인사말</a></li>
+            <li><a href="#ceo">대표 행정사</a></li>
+            <li><a href="#areas">업무 분야</a></li>
+            <li><a href="#process">진행 절차</a></li>
+            <li><a href="#trust">등록 · 자격 정보</a></li>
+            <li><a href="#location">찾아오시는 길</a></li>
+          </ol>
+          <a href="#contact" class="btn btn--dark">상담 신청 <span aria-hidden="true">→</span></a>
+        </aside>
+
+        <div class="doc__body">
+          <section class="block" id="greeting">
+            <div class="block__head">
+              <p class="eyebrow">01 — GREETING</p>
+              <h2 class="block__title reveal">대표님의 일이 이뤄질 때까지,<br />처음부터 끝까지 함께합니다</h2>
+            </div>
+            <div class="prose reveal">
+              <p>안녕하세요, 행정사사무소 이룸 대표 행정사 주상규입니다.</p>
+              <p>한국을 찾는 외국인과 해외로 나가는 기업, 새로운 사업을 시작하는 대표님이 늘어날수록 행정 절차는 더 복잡해지고 있습니다. 비자 하나, 허가 하나가 늦어지면 사업 일정 전체가 멈추기도 합니다.</p>
+              <p>단순히 서류를 대신 내는 일은 어느 행정사나 할 수 있습니다. 그러나 의뢰인의 상황을 꼼꼼히 분석해 가장 확실한 방법을 찾는 일은 경험이 있어야 가능합니다. 이룸은 출입국 공직 경험과 실무를 바탕으로, 의뢰인에게 맞는 해법을 제시하고 결과까지 책임지겠습니다.</p>
+              <p>사무소 이름 '이룸'처럼, 의뢰하신 일이 이뤄질 때까지 함께하겠습니다.</p>
+            </div>
+          </section>
+
+          <section class="block" id="ceo">
+            <div class="block__head">
+              <p class="eyebrow">02 — REPRESENTATIVE</p>
+              <h2 class="block__title reveal">대표 행정사</h2>
+            </div>
+            <div class="profile">
+              <figure class="profile__photo reveal" style="margin:0">
+                <img src="/assets/profile-joo.jpg" alt="주상규 대표 행정사" width="1333" height="2000" loading="lazy" />
+              </figure>
+              <div class="reveal">
+                <p class="profile__en">SANG-KYU JOO</p>
+                <div class="profile__name"><strong>주상규</strong><span>대표 행정사</span></div>
+                <p class="profile__quote">“법무부 출입국 · 외국인정책본부 실무 경험을 바탕으로, 가장 확실한 해법을 제시합니다.”</p>
+                <ul class="profile__list">
+                  <li>숭실대학교 국제통상학과</li>
+                  <li><b>제12회 일반행정사 시험 합격</b></li>
+                  <li>前 법무부 출입국 · 외국인정책본부</li>
+                  <li>前 사회통합프로그램(KIIP) 기본소양평가 구술시험관</li>
+                  <li>행정법률 전문연구원</li>
+                  <li><b>법무부 공식 출입국민원 대행기관</b></li>
+                  <li>現 법무 · 행정 전문가그룹 탁월 출입국정책연구소장</li>
+                </ul>
+                <ul class="tags">
+                  <li>외국인 비자</li><li>체류 · 영주권</li><li>국적취득</li><li>외국인 초청</li><li>기업 외국인 고용</li><li>출입국 사범 · 구제</li><li>외국인투자</li><li>인허가</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <section class="block" id="areas">
+            <div class="block__head">
+              <p class="eyebrow">03 — PRACTICE AREAS</p>
+              <h2 class="block__title reveal">여섯 개 업무 분야</h2>
+            </div>
+            <div class="related related--3">
+              <a href="/fdi-establishment" class="reveal"><small>01 · INVESTMENT</small><strong>외국인투자 · 외환</strong><p>외국인투자법인, 지점 · 연락사무소, 투자비자, 외국환거래 신고</p><em>자세히 보기</em></a>
+              <a href="/animal-quasi-drug" class="reveal"><small>02 · ANIMAL</small><strong>동물인허가</strong><p>동물용 의약외품, 사료제조업, 동물영업, 동물복지인증</p><em>자세히 보기</em></a>
+              <a href="/visa-work" class="reveal"><small>03 · VISA</small><strong>출입국 · 비자</strong><p>취업 · 결혼 · 거주 · 영주권 · 재외동포 · 사범심사 · 미국비자</p><em>자세히 보기</em></a>
+              <a href="/medical-corporation" class="reveal"><small>04 · HEALTHCARE</small><strong>의료 · 요양</strong><p>의료법인, 의료기기 GMP, KAHF 인증, 요양기관</p><em>자세히 보기</em></a>
+              <a href="/national-merit" class="reveal"><small>05 · WELFARE</small><strong>보훈 · 복지</strong><p>국가유공자 등록, 보훈심사, 국립묘지 안장, 장애인 등록</p><em>자세히 보기</em></a>
+              <a href="/g2b-registration" class="reveal"><small>06 · CORPORATE</small><strong>법인행정</strong><p>조달 등록 · 직접생산확인 · 우수제품, 벤처 · 연구소 · ISO 등 인증</p><em>자세히 보기</em></a>
+            </div>
+          </section>
+
+          <section class="block" id="process">
+            <div class="block__head">
+              <p class="eyebrow">04 — PROCESS</p>
+              <h2 class="block__title reveal">서비스 진행 절차</h2>
+              <p class="block__desc">전화나 상담 신청으로 의뢰사항을 알려주시면 행정사가 확인한 뒤 아래 순서로 진행합니다. 업무 종류와 상황에 따라 일부 단계는 함께 진행되거나 순서가 바뀔 수 있습니다.</p>
+            </div>
+            <ol class="timeline timeline--3 reveal">
+              <li><span>01</span><strong>사전미팅</strong></li>
+              <li><span>02</span><strong>계약서 작성<br />비용 결제</strong></li>
+              <li><span>03</span><strong>준비 서류<br />안내</strong></li>
+              <li><span>04</span><strong>필요서류<br />작성 · 취합</strong></li>
+              <li><span>05</span><strong>행정기관<br />접수</strong></li>
+              <li><span>06</span><strong>결과<br />수령</strong></li>
+            </ol>
+          </section>
+
+          <section class="block" id="trust">
+            <div class="block__head">
+              <p class="eyebrow">05 — CREDENTIALS</p>
+              <h2 class="block__title reveal">믿을 수 있는 공식 등록 사무소</h2>
+            </div>
+            <div class="creds">
+              <div class="cred reveal"><small>행정사업무신고번호</small><strong>383000020259</strong></div>
+              <div class="cred reveal"><small>법무부 출입국민원 대행기관</small><strong>25-AS-RG-013</strong></div>
+              <div class="cred reveal"><small>사업자등록번호</small><strong>268-28-01900</strong></div>
+            </div>
+          </section>
+
+          <section class="block" id="location">
+            <div class="block__head">
+              <p class="eyebrow">06 — LOCATION</p>
+              <h2 class="block__title reveal">찾아오시는 길</h2>
+            </div>
+            <div class="map-card reveal">
+              <div class="map-card__info">
+                <h3>행정사사무소 이룸</h3>
+                <p>경기도 안양시 동안구 시민대로 175, 311호<br />(비산동, 동안프라자빌딩 3층)</p>
+                <p>범계역 4번 출구에서 도보 약 3분</p>
+                <p>평일 09:00 – 18:00 · 전화 010-2518-1363</p>
+                <div class="map-card__links">
+                  <a class="btn btn--gold btn--sm" href="https://map.naver.com/p/search/%EC%95%88%EC%96%91%EC%8B%9C%20%EB%8F%99%EC%95%88%EA%B5%AC%20%EC%8B%9C%EB%AF%BC%EB%8C%80%EB%A1%9C%20175">네이버 지도 <span aria-hidden="true">↗</span></a>
+                  <a class="btn btn--ghost btn--sm" href="https://map.kakao.com/?q=%EC%95%88%EC%96%91%EC%8B%9C%20%EB%8F%99%EC%95%88%EA%B5%AC%20%EC%8B%9C%EB%AF%BC%EB%8C%80%EB%A1%9C%20175">카카오맵 <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <div class="map-card__visual" aria-hidden="true">
+                <div class="map-card__pin"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>동안프라자빌딩 311호</div>
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--light">FREE CONSULTATION</p>
+          <h2 class="cta__title reveal">복잡한 인허가,<br />이룸이 이뤄드립니다</h2>
+          <p class="cta__desc reveal">대표님의 사업이 이뤄질 때까지, 처음 상담부터 결과 수령까지 행정사가 직접 함께합니다.</p>
+        </div>
+        <div class="cta__box reveal">
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <div class="messengers">
+            <a href="#" class="msg msg--kakao">KakaoTalk</a>
+            <a href="#" class="msg msg--wechat">WeChat</a>
+            <a href="#" class="msg msg--whatsapp">WhatsApp</a>
+            <a href="#" class="msg msg--line">LINE</a>
+          </div>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg></span>
+          <span class="logo__text"><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></span>
+        </a>
+        <ul class="footer__links">
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li><a href="/introduction#location">찾아오시는 길</a></li>
+          <li><a href="/#faq">자주 묻는 질문</a></li>
+          <li><a href="https://blog.naver.com/joosk2005">블로그</a></li>
+        </ul>
+      </div>
+      <dl class="footer__info">
+        <div><dt>상호명</dt><dd>행정사사무소 이룸</dd></div>
+        <div><dt>대표자</dt><dd>주상규</dd></div>
+        <div><dt>사업자등록번호</dt><dd>268-28-01900</dd></div>
+        <div><dt>행정사업무신고번호</dt><dd>383000020259</dd></div>
+        <div><dt>출입국민원 대행기관</dt><dd>25-AS-RG-013</dd></div>
+        <div><dt>연락처</dt><dd>010-2518-1363</dd></div>
+        <div><dt>이메일</dt><dd>joosk1363@gmail.com</dd></div>
+        <div class="full"><dt>주소</dt><dd>경기 안양시 동안구 시민대로 175 (비산동, 동안프라자빌딩) 311호</dd></div>
+      </dl>
+      <p class="footer__copy">© 행정사사무소 이룸. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <div class="floating">
+    <a href="#contact" class="floating__btn floating__btn--gold" aria-label="무료상담">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>무료상담</span>
+    </a>
+    <a href="#top" class="floating__btn" aria-label="맨 위로">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>TOP</span>
+    </a>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

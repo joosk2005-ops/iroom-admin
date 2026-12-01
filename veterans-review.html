@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>보훈심사 · 이의신청 | 행정사사무소 이룸</title>
+  <meta name="description" content="국가유공자 등록 결정 과정의 요건사실 확인과 보훈심사위원회 심의, 결정에 불복할 때의 이의신청(30일)과 행정심판(90일) 절차를 안내합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sub.css" />
+</head>
+<body class="is-sub">
+  <!-- 이룸 마크: 계단과 달 (assets/logo-mark.svg 와 동일) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="iroom-mark" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="행정사사무소 이룸 홈">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>행정사사무소 이룸</strong>
+          <small>IROOM ADMINISTRATIVE OFFICE</small>
+        </span>
+      </a>
+
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li class="has-sub"><a href="/#investment">외국인투자·외환</a>
+            <ul class="sub">
+              <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+              <li><a href="/branch-liaison">지점 · 연락사무소 설치</a></li>
+              <li><a href="/investor-visa">투자 · 주재원 비자 (D-8 · D-7)</a></li>
+              <li><a href="/investment-immigration">투자이민 (공익 · 부동산)</a></li>
+              <li><a href="/foreign-exchange">외국환거래 신고 · 위규신고</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#animal">동물인허가</a>
+            <ul class="sub">
+              <li><a href="/animal-quasi-drug">동물용 의약외품 · 의료기기</a></li>
+              <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+              <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+              <li><a href="/animal-welfare">동물복지인증</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#immigration">출입국·비자</a>
+            <ul class="sub">
+              <li><a href="/visa-work">취업비자 (E-7 · E-6 · F-2-R)</a></li>
+              <li><a href="/visa-marriage">결혼비자 (F-6) · 혼인귀화</a></li>
+              <li><a href="/visa-residence">거주 · 영주권 (F-2 · F-5)</a></li>
+              <li><a href="/visa-overseas-korean">재외동포 (F-4) · 국적</a></li>
+              <li><a href="/visa-violation">사범심사 · 행정심판</a></li>
+              <li><a href="/visa-usa">미국비자</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#healthcare">의료·요양</a>
+            <ul class="sub">
+              <li><a href="/medical-corporation">의료법인 설립</a></li>
+              <li><a href="/medical-device">의료기기 제조 · 수입 · GMP</a></li>
+              <li><a href="/kahf">KAHF 인증 (외국인환자 유치의료기관)</a></li>
+              <li><a href="/foreign-patient">외국인환자유치업 등록</a></li>
+              <li><a href="/elderly-care">방문요양 · 주야간보호 · 요양원</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#welfare">보훈·복지</a>
+            <ul class="sub">
+              <li><a href="/national-merit">국가유공자 등록</a></li>
+              <li><a href="/veterans-review">보훈심사 · 이의신청</a></li>
+              <li><a href="/national-cemetery">국립묘지 안장</a></li>
+              <li><a href="/disability-registration">장애인 등록</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#corporate">법인행정</a>
+            <ul class="sub">
+              <li><a href="/g2b-registration">나라장터 입찰참가자격 등록</a></li>
+              <li><a href="/direct-production">직접생산확인 · 중기 경쟁제품</a></li>
+              <li><a href="/excellent-product">우수조달물품 · 혁신제품 · MAS</a></li>
+              <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+              <li><a href="/rnd-lab">기업부설연구소 · 연구전담부서</a></li>
+              <li><a href="/social-enterprise">여성기업 · 장애인기업 · 사회적기업</a></li>
+              <li><a href="/sobujang-root">소부장 전문기업 · 뿌리기업</a></li>
+              <li><a href="/iso-certification">ISO 인증</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__util">
+        <div class="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            KR
+          </button>
+          <ul class="lang__list">
+            <li><a href="/" aria-current="true">한국어</a></li>
+            <li><a href="https://en.koreavisaguide.com/">English</a></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn btn--line-gold btn--sm header__cta">무료상담 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <ul class="drawer__menu">
+        <li><a href="/introduction">사무소 소개</a></li>
+      </ul>
+      <div class="drawer__groups"></div>
+      <ul class="drawer__menu">
+        <li><a href="/introduction#location">찾아오시는 길</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--block">무료상담 신청</a>
+      <a href="tel:+821025181363" class="drawer__tel">tel. 010-2518-1363</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="sub-hero" id="top">
+      <svg class="sub-hero__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#iroom-mark"/></svg>
+      <div class="container">
+        <ol class="crumb" aria-label="현재 위치">
+          <li><a href="/">홈</a></li>
+          <li><a href="/#welfare">보훈·복지</a></li>
+          <li aria-current="page">보훈심사 · 이의신청</li>
+        </ol>
+        <p class="eyebrow eyebrow--light reveal">VETERANS REVIEW &amp; APPEAL</p>
+        <h1 class="sub-hero__title reveal">보훈심사 · 이의신청</h1>
+        <p class="sub-hero__lead reveal">국가유공자 등록 신청은 소속 기관의 요건사실 확인과 보훈심사위원회 심의를 거쳐 결정됩니다. 결과에 동의할 수 없다면 이의신청과 행정심판으로 다시 판단을 구할 수 있습니다.</p>
+        <div class="sub-hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="#appeal" class="btn btn--ghost">불복 기한 보기</a>
+        </div>
+        <ul class="facts reveal">
+          <li><span>OBJECTION</span><strong>처분 받은 날부터 30일</strong><small>국가보훈부장관에게 이의신청</small></li>
+          <li><span>APPEAL</span><strong>통보 받은 날부터 90일</strong><small>이의신청 후 행정심판</small></li>
+          <li><span>REVIEW</span><strong>보훈심사위원회</strong><small>심의 · 의결</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="보훈·복지 업무">
+      <div class="container">
+        <ul>
+          <li class="subnav__label">WELFARE</li>
+          <li><a href="/national-merit">국가유공자 등록</a></li>
+          <li><a href="/veterans-review" aria-current="page">보훈심사 · 이의신청</a></li>
+          <li><a href="/national-cemetery">국립묘지 안장</a></li>
+          <li><a href="/disability-registration">장애인 등록</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="doc">
+      <div class="container doc__grid">
+        <aside class="toc" aria-label="이 페이지의 목차">
+          <p>CONTENTS</p>
+          <ol>
+            <li><a href="#review">보훈심사 과정</a></li>
+            <li><a href="#appeal">이의신청</a></li>
+            <li><a href="#trial">행정심판</a></li>
+            <li><a href="#related">함께 보면 좋은 업무</a></li>
+          </ol>
+          <a href="#contact" class="btn btn--dark">상담 신청 <span aria-hidden="true">→</span></a>
+        </aside>
+
+        <div class="doc__body">
+          <section class="block" id="review">
+            <div class="block__head">
+              <p class="eyebrow">01 — REVIEW</p>
+              <h2 class="block__title reveal">보훈심사는 이렇게 진행됩니다</h2>
+            </div>
+            <ol class="timeline timeline--3 reveal">
+              <li><span>01</span><strong>보훈청<br />등록 신청</strong></li>
+              <li><span>02</span><strong>소속 기관<br />요건사실 확인</strong></li>
+              <li><span>03</span><strong>보훈심사위원회<br />심의 · 의결</strong></li>
+              <li><span>04</span><strong>국가유공자 등<br />해당 여부 결정</strong></li>
+              <li><span>05</span><strong>상이처 인정 시<br />신체검사</strong></li>
+              <li><span>06</span><strong>상이등급<br />판정 · 등록</strong></li>
+            </ol>
+            <p class="note">※ 전몰 · 전상 · 순직 · 공상군경 등은 보훈부가 소속했던 기관에 요건사실 확인을 요청하고, 기관이 조사해 통보합니다(국가유공자법 제6조). 요건이 객관적 사실로 확인되는 일부 경우는 심의를 거치지 않을 수 있습니다.</p>
+          </section>
+
+          <section class="block" id="appeal">
+            <div class="block__head">
+              <p class="eyebrow">02 — OBJECTION</p>
+              <h2 class="block__title reveal">이의신청</h2>
+              <p class="block__desc">국가보훈부장관의 처분에 이의가 있으면, 아래 경우에 <b>처분을 받은 날부터 30일 이내</b> 국가보훈부장관에게 이의신청을 할 수 있습니다. 보훈심사위원회 심의 · 의결을 거쳐 결과가 통보됩니다.</p>
+            </div>
+            <ul class="checks reveal">
+              <li class="checks__title">이의신청을 할 수 있는 경우</li>
+              <li>처분이 법령 적용의 착오에 기초했다고 판단될 때</li>
+              <li>처분할 때 중요한 증거자료를 검토하지 않았다고 판단될 때</li>
+              <li>처분 후 관련된 새로운 증거자료가 발견되었을 때</li>
+            </ul>
+            <p class="alert">30일은 짧습니다. 결정 통지서를 받으면 <b>결정 이유</b>부터 확인하고, 어떤 증거가 부족했는지 바로 검토를 시작하세요.</p>
+          </section>
+
+          <section class="block" id="trial">
+            <div class="block__head">
+              <p class="eyebrow">03 — ADMINISTRATIVE APPEAL</p>
+              <h2 class="block__title reveal">행정심판</h2>
+              <p class="block__desc">이의신청과 관계없이 「행정심판법」에 따른 행정심판을 청구할 수 있습니다. 이의신청 결과를 통보받았다면 <b>통보받은 날부터 90일 이내</b>에 청구할 수 있습니다.</p>
+            </div>
+            <div class="paths">
+              <div class="path path--dark reveal"><p class="path__en">ROUTE A</p><h3>이의신청 → 행정심판</h3><ol><li><span>01</span><div><strong>30일 이내 이의신청</strong><p>새 증거 · 검토 누락 · 법령 착오 주장</p></div></li><li><span>02</span><div><strong>결과 통보 후 90일 이내</strong><p>행정심판 청구</p></div></li></ol></div>
+              <div class="path reveal"><p class="path__en">ROUTE B</p><h3>바로 행정심판</h3><ol><li><span>01</span><div><strong>행정심판 청구</strong><p>처분이 있음을 안 날부터 90일, 처분이 있은 날부터 180일 이내</p></div></li></ol></div>
+            </div>
+            <p class="note">※ 출처: 「국가유공자 등 예우 및 지원에 관한 법률」 제6조 · 제74조의18, 「행정심판법」. 행정심판 일반 절차는 <a href="/visa-violation#appeal" style="text-decoration:underline;text-underline-offset:3px">행정심판 안내</a>를 참고하세요.</p>
+          </section>
+
+          <section class="block" id="related">
+            <div class="block__head">
+              <p class="eyebrow">04 — RELATED</p>
+              <h2 class="block__title reveal">함께 보면 좋은 업무</h2>
+            </div>
+            <div class="related">
+              <a href="/national-merit" class="reveal"><small>REGISTRATION</small><strong>국가유공자 등록</strong><p>처음 신청할 때 입증자료를 충분히 갖추는 것이 가장 확실합니다.</p><em>자세히 보기</em></a>
+              <a href="/national-cemetery" class="reveal"><small>CEMETERY</small><strong>국립묘지 안장</strong><p>안장 대상 결정에도 심의와 재심의 절차가 있습니다.</p><em>자세히 보기</em></a>
+              <a href="/disability-registration" class="reveal"><small>DISABILITY</small><strong>장애인 등록</strong><p>장애 정도 결정에 대한 이의신청도 함께 상담받으세요.</p><em>자세히 보기</em></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--light">FREE CONSULTATION</p>
+          <h2 class="cta__title reveal">비해당 결정을 받으셨나요?<br />기한부터 확인하세요</h2>
+          <p class="cta__desc reveal">결정 이유를 분석하고 빠진 증거를 찾아, 이의신청이나 행정심판 중 알맞은 방법으로 다시 다툴 수 있도록 돕습니다.</p>
+        </div>
+        <div class="cta__box reveal">
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <div class="messengers">
+            <a href="#" class="msg msg--kakao">KakaoTalk</a>
+            <a href="#" class="msg msg--wechat">WeChat</a>
+            <a href="#" class="msg msg--whatsapp">WhatsApp</a>
+            <a href="#" class="msg msg--line">LINE</a>
+          </div>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg></span>
+          <span class="logo__text"><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></span>
+        </a>
+        <ul class="footer__links">
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li><a href="/introduction#location">찾아오시는 길</a></li>
+          <li><a href="/#faq">자주 묻는 질문</a></li>
+          <li><a href="https://blog.naver.com/joosk2005">블로그</a></li>
+        </ul>
+      </div>
+      <dl class="footer__info">
+        <div><dt>상호명</dt><dd>행정사사무소 이룸</dd></div>
+        <div><dt>대표자</dt><dd>주상규</dd></div>
+        <div><dt>사업자등록번호</dt><dd>268-28-01900</dd></div>
+        <div><dt>행정사업무신고번호</dt><dd>383000020259</dd></div>
+        <div><dt>출입국민원 대행기관</dt><dd>25-AS-RG-013</dd></div>
+        <div><dt>연락처</dt><dd>010-2518-1363</dd></div>
+        <div><dt>이메일</dt><dd>joosk1363@gmail.com</dd></div>
+        <div class="full"><dt>주소</dt><dd>경기 안양시 동안구 시민대로 175 (비산동, 동안프라자빌딩) 311호</dd></div>
+      </dl>
+      <p class="footer__copy">© 행정사사무소 이룸. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <div class="floating">
+    <a href="#contact" class="floating__btn floating__btn--gold" aria-label="무료상담">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>무료상담</span>
+    </a>
+    <a href="#top" class="floating__btn" aria-label="맨 위로">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>TOP</span>
+    </a>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

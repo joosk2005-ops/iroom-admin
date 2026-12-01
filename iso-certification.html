@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ISO 인증 | 행정사사무소 이룸</title>
+  <meta name="description" content="ISO 9001 품질, ISO 14001 환경, ISO 45001 안전보건 등 경영시스템 인증의 종류, 1단계·2단계 심사 절차, 사후심사와 갱신심사를 안내합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sub.css" />
+</head>
+<body class="is-sub">
+  <!-- 이룸 마크: 계단과 달 (assets/logo-mark.svg 와 동일) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="iroom-mark" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="행정사사무소 이룸 홈">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>행정사사무소 이룸</strong>
+          <small>IROOM ADMINISTRATIVE OFFICE</small>
+        </span>
+      </a>
+
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li class="has-sub"><a href="/#investment">외국인투자·외환</a>
+            <ul class="sub">
+              <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+              <li><a href="/branch-liaison">지점 · 연락사무소 설치</a></li>
+              <li><a href="/investor-visa">투자 · 주재원 비자 (D-8 · D-7)</a></li>
+              <li><a href="/investment-immigration">투자이민 (공익 · 부동산)</a></li>
+              <li><a href="/foreign-exchange">외국환거래 신고 · 위규신고</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#animal">동물인허가</a>
+            <ul class="sub">
+              <li><a href="/animal-quasi-drug">동물용 의약외품 · 의료기기</a></li>
+              <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+              <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+              <li><a href="/animal-welfare">동물복지인증</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#immigration">출입국·비자</a>
+            <ul class="sub">
+              <li><a href="/visa-work">취업비자 (E-7 · E-6 · F-2-R)</a></li>
+              <li><a href="/visa-marriage">결혼비자 (F-6) · 혼인귀화</a></li>
+              <li><a href="/visa-residence">거주 · 영주권 (F-2 · F-5)</a></li>
+              <li><a href="/visa-overseas-korean">재외동포 (F-4) · 국적</a></li>
+              <li><a href="/visa-violation">사범심사 · 행정심판</a></li>
+              <li><a href="/visa-usa">미국비자</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#healthcare">의료·요양</a>
+            <ul class="sub">
+              <li><a href="/medical-corporation">의료법인 설립</a></li>
+              <li><a href="/medical-device">의료기기 제조 · 수입 · GMP</a></li>
+              <li><a href="/kahf">KAHF 인증 (외국인환자 유치의료기관)</a></li>
+              <li><a href="/foreign-patient">외국인환자유치업 등록</a></li>
+              <li><a href="/elderly-care">방문요양 · 주야간보호 · 요양원</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#welfare">보훈·복지</a>
+            <ul class="sub">
+              <li><a href="/national-merit">국가유공자 등록</a></li>
+              <li><a href="/veterans-review">보훈심사 · 이의신청</a></li>
+              <li><a href="/national-cemetery">국립묘지 안장</a></li>
+              <li><a href="/disability-registration">장애인 등록</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#corporate">법인행정</a>
+            <ul class="sub">
+              <li><a href="/g2b-registration">나라장터 입찰참가자격 등록</a></li>
+              <li><a href="/direct-production">직접생산확인 · 중기 경쟁제품</a></li>
+              <li><a href="/excellent-product">우수조달물품 · 혁신제품 · MAS</a></li>
+              <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+              <li><a href="/rnd-lab">기업부설연구소 · 연구전담부서</a></li>
+              <li><a href="/social-enterprise">여성기업 · 장애인기업 · 사회적기업</a></li>
+              <li><a href="/sobujang-root">소부장 전문기업 · 뿌리기업</a></li>
+              <li><a href="/iso-certification">ISO 인증</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__util">
+        <div class="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            KR
+          </button>
+          <ul class="lang__list">
+            <li><a href="/" aria-current="true">한국어</a></li>
+            <li><a href="https://en.koreavisaguide.com/">English</a></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn btn--line-gold btn--sm header__cta">무료상담 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <ul class="drawer__menu">
+        <li><a href="/introduction">사무소 소개</a></li>
+      </ul>
+      <div class="drawer__groups"></div>
+      <ul class="drawer__menu">
+        <li><a href="/introduction#location">찾아오시는 길</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--block">무료상담 신청</a>
+      <a href="tel:+821025181363" class="drawer__tel">tel. 010-2518-1363</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="sub-hero" id="top">
+      <svg class="sub-hero__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#iroom-mark"/></svg>
+      <div class="container">
+        <ol class="crumb" aria-label="현재 위치">
+          <li><a href="/">홈</a></li>
+          <li><a href="/#corporate">법인행정</a></li>
+          <li aria-current="page">ISO 인증</li>
+        </ol>
+        <p class="eyebrow eyebrow--light reveal">ISO MANAGEMENT SYSTEMS</p>
+        <h1 class="sub-hero__title reveal">ISO 인증</h1>
+        <p class="sub-hero__lead reveal">국제표준에 맞는 경영시스템을 갖추고 운영하고 있음을 인증기관이 심사해 확인하는 제도입니다. 대기업 협력사 등록, 해외 거래, 공공 입찰 등에서 요구되는 경우가 많습니다.</p>
+        <div class="sub-hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="#process" class="btn btn--ghost">인증 절차 보기</a>
+        </div>
+        <ul class="facts reveal">
+          <li><span>AUDIT</span><strong>1단계 · 2단계 심사</strong><small>문서 심사 · 현장 심사</small></li>
+          <li><span>CYCLE</span><strong>3년 주기</strong><small>매년 사후심사 · 3년 갱신</small></li>
+          <li><span>WHO</span><strong>인정받은 인증기관</strong><small>인정기구 등록 기관 확인</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="법인행정 업무">
+      <div class="container">
+        <ul>
+          <li class="subnav__label">CORPORATE</li>
+          <li><a href="/g2b-registration">나라장터 등록</a></li>
+          <li><a href="/direct-production">직접생산확인</a></li>
+          <li><a href="/excellent-product">우수조달 · 혁신제품 · MAS</a></li>
+          <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+          <li><a href="/rnd-lab">기업부설연구소</a></li>
+          <li><a href="/social-enterprise">여성 · 장애인 · 사회적기업</a></li>
+          <li><a href="/sobujang-root">소부장 · 뿌리기업</a></li>
+          <li><a href="/iso-certification" aria-current="page">ISO 인증</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div class="doc">
+      <div class="container doc__grid">
+        <aside class="toc" aria-label="이 페이지의 목차">
+          <p>CONTENTS</p>
+          <ol>
+            <li><a href="#types">주요 규격</a></li>
+            <li><a href="#process">인증 절차</a></li>
+            <li><a href="#cycle">인증 유지</a></li>
+            <li><a href="#related">함께 보면 좋은 업무</a></li>
+          </ol>
+          <a href="#contact" class="btn btn--dark">상담 신청 <span aria-hidden="true">→</span></a>
+        </aside>
+        <div class="doc__body">
+          <section class="block" id="types">
+            <div class="block__head">
+              <p class="eyebrow">01 — STANDARDS</p>
+              <h2 class="block__title reveal">많이 받는 ISO 규격</h2>
+            </div>
+            <div class="types types--4">
+              <article class="type type--main reveal"><p class="type__en">ISO 9001</p><h3>품질경영</h3><p>제품 · 서비스 품질을 관리하는 체계. 가장 기본이 되는 규격</p></article>
+              <article class="type reveal"><p class="type__en">ISO 14001</p><h3>환경경영</h3><p>환경 영향 관리 체계. ESG 대응에 활용</p></article>
+              <article class="type reveal"><p class="type__en">ISO 45001</p><h3>안전보건경영</h3><p>산업재해 예방을 위한 안전보건 관리 체계</p></article>
+              <article class="type reveal"><p class="type__en">ISO 13485 등</p><h3>산업별 규격</h3><p>의료기기 품질경영 등 업종별 특화 규격</p></article>
+            </div>
+            <p class="note">※ 여러 규격을 함께 운영하는 통합 경영시스템으로 동시에 심사받을 수도 있습니다.</p>
+          </section>
+
+          <section class="block" id="process">
+            <div class="block__head">
+              <p class="eyebrow">02 — PROCESS</p>
+              <h2 class="block__title reveal">인증 절차</h2>
+            </div>
+            <ol class="timeline timeline--3 reveal">
+              <li><span>01</span><strong>규격 선택<br />현황 진단</strong></li>
+              <li><span>02</span><strong>매뉴얼 · 절차서<br />정비</strong></li>
+              <li><span>03</span><strong>시스템 운영<br />기록 축적</strong></li>
+              <li><span>04</span><strong>내부심사 ·<br />경영검토</strong></li>
+              <li><span>05</span><strong>1단계 심사<br />문서 · 준비도</strong></li>
+              <li><span>06</span><strong>2단계 심사<br />현장 · 인증서 발급</strong></li>
+            </ol>
+            <p class="alert">인증 심사는 문서만이 아니라 <b>실제로 운영한 기록</b>(내부심사, 경영검토, 시정조치)을 확인합니다. 문서를 만든 뒤 일정 기간 운영하는 시간이 필요합니다.</p>
+          </section>
+
+          <section class="block" id="cycle">
+            <div class="block__head">
+              <p class="eyebrow">03 — MAINTENANCE</p>
+              <h2 class="block__title reveal">인증 유지</h2>
+            </div>
+            <div class="types types--2">
+              <article class="type reveal"><p class="type__en">SURVEILLANCE</p><h3>사후심사</h3><p>인증 후 매년(통상 12개월 주기) 시스템이 유지되는지 확인</p></article>
+              <article class="type type--main reveal"><p class="type__en">RECERTIFICATION</p><h3>갱신심사</h3><p>3년마다 전체 시스템을 다시 심사해 인증 갱신</p></article>
+            </div>
+            <p class="note">※ 공공 입찰의 ISO 가점 여부와 배점은 발주기관 공고마다 다르므로 공고문 기준으로 확인합니다. 인증기관이 인정기구에 등록된 곳인지도 확인하세요.</p>
+          </section>
+
+          <section class="block" id="related">
+            <div class="block__head">
+              <p class="eyebrow">04 — RELATED</p>
+              <h2 class="block__title reveal">함께 보면 좋은 업무</h2>
+            </div>
+            <div class="related">
+              <a href="/medical-device" class="reveal"><small>GMP</small><strong>의료기기 GMP</strong><p>의료기기 업체는 식약처 GMP 적합성 인정과 함께 준비하세요.</p><em>자세히 보기</em></a>
+              <a href="/excellent-product" class="reveal"><small>PROCUREMENT</small><strong>우수조달물품</strong><p>품질경영 체계는 우수제품 심사에도 도움이 됩니다.</p><em>자세히 보기</em></a>
+              <a href="/direct-production" class="reveal"><small>DIRECT PRODUCTION</small><strong>직접생산확인</strong><p>생산 관리 체계를 갖춰 실태조사에 대비하세요.</p><em>자세히 보기</em></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--light">FREE CONSULTATION</p>
+          <h2 class="cta__title reveal">ISO 인증,<br />문서보다 운영이 먼저입니다</h2>
+          <p class="cta__desc reveal">회사 업무에 맞는 규격을 고르고, 매뉴얼·절차서 정비와 내부심사, 인증기관 심사 대응까지 단계별로 준비합니다.</p>
+        </div>
+        <div class="cta__box reveal">
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <div class="messengers">
+            <a href="#" class="msg msg--kakao">KakaoTalk</a>
+            <a href="#" class="msg msg--wechat">WeChat</a>
+            <a href="#" class="msg msg--whatsapp">WhatsApp</a>
+            <a href="#" class="msg msg--line">LINE</a>
+          </div>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg></span>
+          <span class="logo__text"><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></span>
+        </a>
+        <ul class="footer__links">
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li><a href="/introduction#location">찾아오시는 길</a></li>
+          <li><a href="/#faq">자주 묻는 질문</a></li>
+          <li><a href="https://blog.naver.com/joosk2005">블로그</a></li>
+        </ul>
+      </div>
+      <dl class="footer__info">
+        <div><dt>상호명</dt><dd>행정사사무소 이룸</dd></div>
+        <div><dt>대표자</dt><dd>주상규</dd></div>
+        <div><dt>사업자등록번호</dt><dd>268-28-01900</dd></div>
+        <div><dt>행정사업무신고번호</dt><dd>383000020259</dd></div>
+        <div><dt>출입국민원 대행기관</dt><dd>25-AS-RG-013</dd></div>
+        <div><dt>연락처</dt><dd>010-2518-1363</dd></div>
+        <div><dt>이메일</dt><dd>joosk1363@gmail.com</dd></div>
+        <div class="full"><dt>주소</dt><dd>경기 안양시 동안구 시민대로 175 (비산동, 동안프라자빌딩) 311호</dd></div>
+      </dl>
+      <p class="footer__copy">© 행정사사무소 이룸. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <div class="floating">
+    <a href="#contact" class="floating__btn floating__btn--gold" aria-label="무료상담">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>무료상담</span>
+    </a>
+    <a href="#top" class="floating__btn" aria-label="맨 위로">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>TOP</span>
+    </a>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

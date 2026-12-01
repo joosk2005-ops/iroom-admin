@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>동물용 의약외품 · 의료기기 | 행정사사무소 이룸</title>
+  <meta name="description" content="반려동물 샴푸·티슈·탈취제 등 동물용 의약외품의 분류(가목·나목), 제조관리자·수입관리자 자격, 제조업·수입업 신고와 품목신고 절차를 안내합니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/sub.css" />
+</head>
+<body class="is-sub">
+  <!-- 이룸 마크: 계단과 달 (assets/logo-mark.svg 와 동일) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="iroom-mark" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="/" class="logo" aria-label="행정사사무소 이룸 홈">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg>
+        </span>
+        <span class="logo__text">
+          <strong>행정사사무소 이룸</strong>
+          <small>IROOM ADMINISTRATIVE OFFICE</small>
+        </span>
+      </a>
+
+      <nav class="gnb" aria-label="주 메뉴">
+        <ul>
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li class="has-sub"><a href="/#investment">외국인투자·외환</a>
+            <ul class="sub">
+              <li><a href="/fdi-establishment">외국인투자법인 설립</a></li>
+              <li><a href="/branch-liaison">지점 · 연락사무소 설치</a></li>
+              <li><a href="/investor-visa">투자 · 주재원 비자 (D-8 · D-7)</a></li>
+              <li><a href="/investment-immigration">투자이민 (공익 · 부동산)</a></li>
+              <li><a href="/foreign-exchange">외국환거래 신고 · 위규신고</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#animal">동물인허가</a>
+            <ul class="sub">
+              <li><a href="/animal-quasi-drug">동물용 의약외품 · 의료기기</a></li>
+              <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+              <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+              <li><a href="/animal-welfare">동물복지인증</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#immigration">출입국·비자</a>
+            <ul class="sub">
+              <li><a href="/visa-work">취업비자 (E-7 · E-6 · F-2-R)</a></li>
+              <li><a href="/visa-marriage">결혼비자 (F-6) · 혼인귀화</a></li>
+              <li><a href="/visa-residence">거주 · 영주권 (F-2 · F-5)</a></li>
+              <li><a href="/visa-overseas-korean">재외동포 (F-4) · 국적</a></li>
+              <li><a href="/visa-violation">사범심사 · 행정심판</a></li>
+              <li><a href="/visa-usa">미국비자</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#healthcare">의료·요양</a>
+            <ul class="sub">
+              <li><a href="/medical-corporation">의료법인 설립</a></li>
+              <li><a href="/medical-device">의료기기 제조 · 수입 · GMP</a></li>
+              <li><a href="/kahf">KAHF 인증 (외국인환자 유치의료기관)</a></li>
+              <li><a href="/foreign-patient">외국인환자유치업 등록</a></li>
+              <li><a href="/elderly-care">방문요양 · 주야간보호 · 요양원</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#welfare">보훈·복지</a>
+            <ul class="sub">
+              <li><a href="/national-merit">국가유공자 등록</a></li>
+              <li><a href="/veterans-review">보훈심사 · 이의신청</a></li>
+              <li><a href="/national-cemetery">국립묘지 안장</a></li>
+              <li><a href="/disability-registration">장애인 등록</a></li>
+            </ul>
+          </li>
+          <li class="has-sub"><a href="/#corporate">법인행정</a>
+            <ul class="sub">
+              <li><a href="/g2b-registration">나라장터 입찰참가자격 등록</a></li>
+              <li><a href="/direct-production">직접생산확인 · 중기 경쟁제품</a></li>
+              <li><a href="/excellent-product">우수조달물품 · 혁신제품 · MAS</a></li>
+              <li><a href="/venture-innobiz">벤처 · 이노비즈 · 메인비즈</a></li>
+              <li><a href="/rnd-lab">기업부설연구소 · 연구전담부서</a></li>
+              <li><a href="/social-enterprise">여성기업 · 장애인기업 · 사회적기업</a></li>
+              <li><a href="/sobujang-root">소부장 전문기업 · 뿌리기업</a></li>
+              <li><a href="/iso-certification">ISO 인증</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="header__util">
+        <div class="lang">
+          <button class="lang__btn" type="button" aria-haspopup="true" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>
+            KR
+          </button>
+          <ul class="lang__list">
+            <li><a href="/" aria-current="true">한국어</a></li>
+            <li><a href="https://en.koreavisaguide.com/">English</a></li>
+          </ul>
+        </div>
+        <a href="#contact" class="btn btn--line-gold btn--sm header__cta">무료상담 <span aria-hidden="true">↗</span></a>
+        <button class="menu-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="drawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <ul class="drawer__menu">
+        <li><a href="/introduction">사무소 소개</a></li>
+      </ul>
+      <div class="drawer__groups"></div>
+      <ul class="drawer__menu">
+        <li><a href="/introduction#location">찾아오시는 길</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--gold btn--block">무료상담 신청</a>
+      <a href="tel:+821025181363" class="drawer__tel">tel. 010-2518-1363</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ SUB HERO ============ -->
+    <section class="sub-hero" id="top">
+      <svg class="sub-hero__mark" viewBox="0 0 64 64" aria-hidden="true"><use href="#iroom-mark"/></svg>
+      <div class="container">
+        <ol class="crumb" aria-label="현재 위치">
+          <li><a href="/">홈</a></li>
+          <li><a href="/#animal">동물인허가</a></li>
+          <li aria-current="page">동물용 의약외품 · 의료기기</li>
+        </ol>
+        <p class="eyebrow eyebrow--light reveal">VETERINARY QUASI-DRUGS</p>
+        <h1 class="sub-hero__title reveal">동물용 의약외품 · 의료기기</h1>
+        <p class="sub-hero__lead reveal">반려동물 샴푸, 위생 티슈, 탈취제처럼 동물에게 직접 쓰는 제품은 동물용 의약외품으로 관리됩니다. 제품 분류부터 관리자 선임, 제조업·수입업 신고와 품목신고까지 출시 전 인허가를 함께 준비합니다.</p>
+        <div class="sub-hero__actions reveal">
+          <a href="#contact" class="btn btn--gold">무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="#process" class="btn btn--ghost">신고 절차 보기</a>
+        </div>
+        <ul class="facts reveal">
+          <li><span>WHERE</span><strong>농림축산검역본부</strong><small>제조업 · 수입업 신고</small></li>
+          <li><span>KEY RULE</span><strong>업 신고 + 품목신고 동시</strong><small>1개 이상 품목과 함께 접수</small></li>
+          <li><span>MANAGER</span><strong>나목은 약사 아니어도 가능</strong><small>이공계 학력 · 경력 요건</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORY NAV ============ -->
+    <nav class="subnav" aria-label="동물인허가 업무">
+      <div class="container">
+        <ul>
+          <li class="subnav__label">ANIMAL</li>
+          <li><a href="/animal-quasi-drug" aria-current="page">동물용 의약외품 · 의료기기</a></li>
+          <li><a href="/feed-manufacturing">사료제조업 · 성분등록</a></li>
+          <li><a href="/animal-business">동물영업 허가 · 등록</a></li>
+          <li><a href="/animal-welfare">동물복지인증</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ============ DOCUMENT ============ -->
+    <div class="doc">
+      <div class="container doc__grid">
+        <aside class="toc" aria-label="이 페이지의 목차">
+          <p>CONTENTS</p>
+          <ol>
+            <li><a href="#class">제품 분류</a></li>
+            <li><a href="#manager">제조 · 수입관리자</a></li>
+            <li><a href="#require">신고 요건 · 서류</a></li>
+            <li><a href="#process">신고 절차</a></li>
+            <li><a href="#caution">품목신고 주의사항</a></li>
+            <li><a href="#related">함께 보면 좋은 업무</a></li>
+          </ol>
+          <a href="#contact" class="btn btn--dark">상담 신청 <span aria-hidden="true">→</span></a>
+        </aside>
+
+        <div class="doc__body">
+          <!-- 01 -->
+          <section class="block" id="class">
+            <div class="block__head">
+              <p class="eyebrow">01 — CLASSIFICATION</p>
+              <h2 class="block__title reveal">우리 제품은 가목일까, 나목일까?</h2>
+              <p class="block__desc">「동물용 의약품등 취급규칙」에 따른 동물용 의약외품은 가목과 나목으로 나뉩니다. 어느 쪽이냐에 따라 관리자 자격과 품목 절차가 달라지므로 <b>분류 확정이 첫 단계</b>입니다.</p>
+            </div>
+            <div class="table-wrap reveal">
+              <table class="table">
+                <thead><tr><th scope="col">구분</th><th scope="col">가목</th><th scope="col">나목</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">예시</th><td>고시로 정한 품목 (성분 · 목적에 따라 판단)</td><td class="hl">샴푸 · 린스 등 세척 · 목욕용제, 위생용 티슈 · 거즈, 가리개 등</td></tr>
+                  <tr><th scope="row">관리자</th><td>약사 (원칙)</td><td class="hl">의사 · 수의사 · 약사 또는 학력 · 경력 요건을 갖춘 사람</td></tr>
+                  <tr><th scope="row">품목 절차</th><td>고시 품목은 한국동물약품협회에 품목신고</td><td class="hl">품목신고</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="alert">같은 샴푸라도 <b>피부병 치료, 질병 예방</b>처럼 의약적 효능을 내세우면 동물용 의약품으로 분류될 수 있습니다. 반려동물 간식·영양제는 보조사료와 구분도 필요합니다. 제품 기획 단계에서 분류부터 확정하세요.</p>
+          </section>
+
+          <!-- 02 -->
+          <section class="block" id="manager">
+            <div class="block__head">
+              <p class="eyebrow">02 — MANAGER</p>
+              <h2 class="block__title reveal">제조관리자 · 수입관리자, 약사가 꼭 필요한가요?</h2>
+              <p class="block__desc">나목 제품은 약사가 아니어도 관리자가 될 수 있습니다. 예를 들어 화학공학과를 졸업한 직원이 있다면 그 직원을 관리자로 두는 방안을 검토할 수 있습니다.</p>
+            </div>
+            <ul class="checks reveal">
+              <li class="checks__title">나목 제품 관리자로 인정되는 사람</li>
+              <li>의사 · 수의사 · 약사</li>
+              <li>4년제 대학 이공계 학과 졸업자</li>
+              <li>4년제 비이공계 졸업 + 제조업무 경력 2년 이상</li>
+              <li>전문대 이공계 졸업 + 제조업무 경력 1~2년 이상 (수업연한별)</li>
+              <li>전문대 비이공계 졸업 + 제조업무 경력 3년 이상</li>
+              <li>고등학교 졸업 + 제조업무 경력 4년 이상</li>
+            </ul>
+            <p class="note">※ 학력·경력 증빙서류가 필요하며, 세부 요건은 고시와 담당 기관 판단에 따라 달라질 수 있습니다.</p>
+          </section>
+
+          <!-- 03 -->
+          <section class="block" id="require">
+            <div class="block__head">
+              <p class="eyebrow">03 — REQUIREMENTS</p>
+              <h2 class="block__title reveal">제조업 신고 요건과 서류</h2>
+              <p class="block__desc">제조업 신고는 농림축산검역본부에 접수하며, 신고 전에 인력과 시설을 갖춰야 합니다. 해외 제품을 들여온다면 수입관리자를 두고 수입업 신고를 합니다.</p>
+            </div>
+            <div class="types">
+              <article class="type reveal"><p class="type__en">WORKROOM</p><h3>작업소</h3><p>원료 칭량, 혼합, 충전, 포장 작업 공간</p></article>
+              <article class="type reveal"><p class="type__en">STORAGE</p><h3>보관소</h3><p>원료, 자재, 완제품을 구분해 보관하는 공간</p></article>
+              <article class="type reveal"><p class="type__en">LAB</p><h3>시험실</h3><p>원료와 완제품의 품질을 시험하는 공간 (위탁 가능 여부 별도 검토)</p></article>
+            </div>
+            <ul class="checks reveal" style="margin-top:24px">
+              <li class="checks__title">일반적인 제출 서류</li>
+              <li>동물용 의약외품 제조업 신고서</li>
+              <li>대표자 · 제조관리자 의사 진단서</li>
+              <li>제조관리자 자격 관련 서류</li>
+              <li>제조시설 구조 · 설비 서류, 시설내역서 (도면 포함)</li>
+              <li>제조품목 신고서 (1개 이상 품목)</li>
+            </ul>
+          </section>
+
+          <!-- 04 -->
+          <section class="block" id="process">
+            <div class="block__head">
+              <p class="eyebrow">04 — PROCESS</p>
+              <h2 class="block__title reveal">제조업 신고와 품목신고는 동시에</h2>
+              <p class="block__desc">제조업 신고는 <b>1개 이상의 품목신고와 함께</b> 접수해야 합니다. 공장과 인력만 먼저 갖추고 제품은 나중에 정하는 방식으로는 진행할 수 없습니다.</p>
+            </div>
+            <ol class="timeline timeline--3 reveal">
+              <li><span>01</span><strong>제품 분류 확인<br />신고 기관 확인</strong></li>
+              <li><span>02</span><strong>제조관리자<br />확보</strong></li>
+              <li><span>03</span><strong>시설 준비<br />구획 · 도면</strong></li>
+              <li><span>04</span><strong>품목 서류<br />작성</strong></li>
+              <li><span>05</span><strong>제조업 + 품목<br />동시 접수</strong></li>
+              <li><span>06</span><strong>보완 대응<br />신고 수리</strong></li>
+            </ol>
+            <p class="note">※ 품목 서류: 원료약품 및 그 분량, 제조방법, 규격 및 시험방법, 저장방법과 사용기한. 첫 제품의 처방과 시험 자료가 준비되어야 신고를 시작할 수 있습니다.</p>
+          </section>
+
+          <!-- 05 -->
+          <section class="block" id="caution">
+            <div class="block__head">
+              <p class="eyebrow">05 — CHECKPOINTS</p>
+              <h2 class="block__title reveal">품목신고에서 자주 보완되는 부분</h2>
+            </div>
+            <article class="stepd"><span class="stepd__no">01</span><div><h3>조합향료의 세부 조성</h3><p>성분표에 'Fragrance'로만 적힌 향료도 세부 구성 성분과 조성비 자료가 필요합니다. 공급사가 공개를 꺼리는 경우가 많아 원료 선정 단계에서 확인해야 합니다.</p></div></article>
+            <article class="stepd"><span class="stepd__no">02</span><div><h3>배합금지 · 배합한도 원료</h3><p>반려동물 위생용품 원료는 화장품 안전기준을 준용해 검토하는 경우가 많습니다. 배합금지 원료인지, 한도를 넘지 않는지 확인합니다.</p></div></article>
+            <article class="stepd"><span class="stepd__no">03</span><div><h3>서류 간 일치</h3><p>처방서, 원료 규격서, 시험성적서(COA), MSDS의 원료명과 함량이 서로 맞아야 합니다. 작은 불일치도 보완 요청으로 이어집니다.</p></div></article>
+            <article class="stepd"><span class="stepd__no">04</span><div><h3>표시사항과 광고 문구</h3><p>용기와 포장에 '동물용의약외품' 표시를 해야 합니다.</p><p class="alert">'피부염 개선', '세균 감염 예방'처럼 질병을 직접 언급하면 의약품으로 오인하게 하는 광고가 되어 <b>약사법 위반으로 5년 이하 징역 또는 5천만 원 이하 벌금</b>에 처해질 수 있습니다.</p></div></article>
+            <article class="stepd"><span class="stepd__no">05</span><div><h3>신고 이후 변경</h3><p>원료 변경, 용량 추가, 포장 변경 등이 있으면 변경신고가 필요할 수 있습니다.</p></div></article>
+          </section>
+
+          <!-- 06 -->
+          <section class="block" id="related">
+            <div class="block__head">
+              <p class="eyebrow">06 — RELATED</p>
+              <h2 class="block__title reveal">함께 보면 좋은 업무</h2>
+            </div>
+            <div class="related">
+              <a href="/feed-manufacturing" class="reveal"><small>FEED</small><strong>사료제조업 · 성분등록</strong><p>반려동물 간식·영양제가 사료에 해당한다면 사료제조업 등록과 성분등록이 필요합니다.</p><em>자세히 보기</em></a>
+              <a href="/medical-device" class="reveal"><small>MEDICAL DEVICE</small><strong>의료기기 제조 · 수입 · GMP</strong><p>사람용 의료기기 제조·수입 허가와 GMP 인증을 안내합니다.</p><em>자세히 보기</em></a>
+              <a href="/animal-business" class="reveal"><small>PET BUSINESS</small><strong>동물영업 허가 · 등록</strong><p>반려동물 판매·생산·위탁관리 등 동물보호법상 영업 허가와 등록입니다.</p><em>자세히 보기</em></a>
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============ CONTACT CTA ============ -->
+    <section class="cta" id="contact">
+      <div class="container cta__inner">
+        <div class="cta__text">
+          <p class="eyebrow eyebrow--light">FREE CONSULTATION</p>
+          <h2 class="cta__title reveal">설비와 원료를 들이기 전에,<br />분류부터 확인하세요</h2>
+          <p class="cta__desc reveal">제품 자료를 보내 주시면 분류와 관리자 자격, 필요 서류를 먼저 검토해 드립니다.</p>
+        </div>
+        <div class="cta__box reveal">
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <div class="messengers">
+            <a href="#" class="msg msg--kakao">KakaoTalk</a>
+            <a href="#" class="msg msg--wechat">WeChat</a>
+            <a href="#" class="msg msg--whatsapp">WhatsApp</a>
+            <a href="#" class="msg msg--line">LINE</a>
+          </div>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <a href="/" class="logo logo--footer">
+          <span class="logo__mark" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#iroom-mark"/></svg></span>
+          <span class="logo__text"><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></span>
+        </a>
+        <ul class="footer__links">
+          <li><a href="/introduction">사무소 소개</a></li>
+          <li><a href="/introduction#location">찾아오시는 길</a></li>
+          <li><a href="/#faq">자주 묻는 질문</a></li>
+          <li><a href="https://blog.naver.com/joosk2005">블로그</a></li>
+        </ul>
+      </div>
+      <dl class="footer__info">
+        <div><dt>상호명</dt><dd>행정사사무소 이룸</dd></div>
+        <div><dt>대표자</dt><dd>주상규</dd></div>
+        <div><dt>사업자등록번호</dt><dd>268-28-01900</dd></div>
+        <div><dt>행정사업무신고번호</dt><dd>383000020259</dd></div>
+        <div><dt>출입국민원 대행기관</dt><dd>25-AS-RG-013</dd></div>
+        <div><dt>연락처</dt><dd>010-2518-1363</dd></div>
+        <div><dt>이메일</dt><dd>joosk1363@gmail.com</dd></div>
+        <div class="full"><dt>주소</dt><dd>경기 안양시 동안구 시민대로 175 (비산동, 동안프라자빌딩) 311호</dd></div>
+      </dl>
+      <p class="footer__copy">© 행정사사무소 이룸. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating -->
+  <div class="floating">
+    <a href="#contact" class="floating__btn floating__btn--gold" aria-label="무료상담">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+      <span>무료상담</span>
+    </a>
+    <a href="#top" class="floating__btn" aria-label="맨 위로">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      <span>TOP</span>
+    </a>
+  </div>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

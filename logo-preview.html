@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>이룸 마크 시안 2차</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<style>
+  body { margin: 0; font-family: "Pretendard Variable", sans-serif; background: #faf8f4; color: #151c28; }
+  h1 { font-size: 22px; padding: 32px 40px 0; margin: 0; }
+  .lead { padding: 8px 40px 0; margin: 0; color: #4a5365; font-size: 14px; }
+  .row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; padding: 24px 40px 40px; }
+  .opt { background: #fff; border: 1px solid rgba(21,28,40,.09); border-radius: 16px; overflow: hidden; }
+  .opt h2 { font-size: 16px; margin: 0; padding: 18px 20px 4px; }
+  .opt p { font-size: 13px; color: #4a5365; margin: 0; padding: 0 20px 6px; line-height: 1.6; }
+  .opt .jamo { padding-bottom: 16px; color: #9a7a3e; font-weight: 600; }
+  .stage { display: flex; align-items: center; justify-content: center; gap: 28px; padding: 32px 20px; }
+  .navy { background: #09111e; color: #c6a463; }
+  .ivory { background: #f4f0e8; color: #9a7a3e; }
+  .stage svg.big { width: 140px; height: 140px; }
+  .sizes { display: flex; align-items: flex-end; gap: 14px; }
+  .sizes svg:nth-child(1) { width: 48px; height: 48px; }
+  .sizes svg:nth-child(2) { width: 32px; height: 32px; }
+  .sizes svg:nth-child(3) { width: 20px; height: 20px; }
+  .lockup { display: flex; align-items: center; gap: 12px; padding: 22px 20px; }
+  .lockup svg { width: 40px; height: 40px; }
+  .lockup strong { display: block; color: #fff; font-size: 18px; font-weight: 800; }
+  .lockup small { display: block; color: #e0c58a; font-size: 11px; letter-spacing: .02em; margin-top: 3px; }
+  @media (max-width: 900px) { .row { grid-template-columns: 1fr; padding: 20px; } h1, .lead { padding-left: 20px; padding-right: 20px; } }
+</style>
+</head>
+<body>
+<h1>행정사사무소 이룸 — 자모 그림형 마크 시안</h1>
+<p class="lead">'이룸'의 자음·모음(ㅇ ㅣ ㄹ ㅜ ㅁ)을 글자로 읽히지 않게 흩어, 하나의 그림으로 다시 짰습니다.</p>
+
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <!-- A. 길과 해 -->
+    <symbol id="mark-a" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <rect x="2" y="2" width="60" height="60" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M20 32a12 12 0 0 1 24 0"/>
+          <path d="M8 32h48"/>
+          <path d="M32 18v-6M22 22l-4-4M42 22l4-4" stroke-width="2"/>
+          <path d="M32 32v6h16v8H16v8h16v8"/>
+        </g>
+      </g>
+    </symbol>
+
+    <!-- B. ㄹ 바람개비 -->
+    <symbol id="mark-b" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square" stroke-linejoin="miter">
+        <path id="arm" d="M5 24V5h21v11H15"/>
+        <use href="#arm" transform="rotate(90 32 32)"/>
+        <use href="#arm" transform="rotate(180 32 32)"/>
+        <use href="#arm" transform="rotate(270 32 32)"/>
+        <circle cx="32" cy="32" r="7"/>
+        <path d="M32 27.5v9"/>
+      </g>
+    </symbol>
+
+    <!-- C. 계단과 달 -->
+    <symbol id="mark-c" viewBox="0 0 64 64">
+      <g fill="none" stroke="currentColor" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M40 2H2v60h60V24" stroke-width="1.6"/>
+        <g stroke-width="2.6">
+          <path d="M10 54h12V44h12V34h12V24"/>
+          <path d="M46 24v30H10"/>
+          <circle cx="54" cy="10" r="5.5"/>
+        </g>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="row">
+  <div class="opt">
+    <h2>A. 길과 해 (추천)</h2>
+    <p>네모난 문(ㅁ) 안에서 굽이진 길(ㄹ)이 지평선(ㅜ)을 지나 떠오르는 해(ㅇ)로 이어집니다. 의뢰인의 목표를 끝까지 '이뤄 드린다'는 뜻.</p>
+    <p class="jamo">ㅁ 테두리 · ㅇ 떠오르는 해 · ㅣ 햇살 · ㅜ 지평선 · ㄹ 길</p>
+    <div class="stage navy"><svg class="big"><use href="#mark-a"/></svg><div class="sizes"><svg><use href="#mark-a"/></svg><svg><use href="#mark-a"/></svg><svg><use href="#mark-a"/></svg></div></div>
+    <div class="stage ivory"><svg class="big"><use href="#mark-a"/></svg><div class="sizes"><svg><use href="#mark-a"/></svg><svg><use href="#mark-a"/></svg><svg><use href="#mark-a"/></svg></div></div>
+    <div class="lockup navy"><svg style="color:#c6a463"><use href="#mark-a"/></svg><div><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></div></div>
+  </div>
+  <div class="opt">
+    <h2>B. ㄹ 바람개비</h2>
+    <p>ㄹ 획 네 개가 돌며 정사각을 이루고, 가운데에 ㅇ과 ㅣ가 모입니다. 전통 번개무늬(뇌문)를 닮아 한국적이고, 여러 분야가 한곳에 모이는 원스톱을 뜻합니다.</p>
+    <p class="jamo">ㄹ × 4 바깥 · ㅇ 가운데 · ㅣ 중심축 · 전체 실루엣 ㅁ</p>
+    <div class="stage navy"><svg class="big"><use href="#mark-b"/></svg><div class="sizes"><svg><use href="#mark-b"/></svg><svg><use href="#mark-b"/></svg><svg><use href="#mark-b"/></svg></div></div>
+    <div class="stage ivory"><svg class="big"><use href="#mark-b"/></svg><div class="sizes"><svg><use href="#mark-b"/></svg><svg><use href="#mark-b"/></svg><svg><use href="#mark-b"/></svg></div></div>
+    <div class="lockup navy"><svg style="color:#c6a463"><use href="#mark-b"/></svg><div><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></div></div>
+  </div>
+  <div class="opt">
+    <h2>C. 계단과 달</h2>
+    <p>ㄹ을 펼친 계단을 한 칸씩 올라 테두리 밖의 달(ㅇ)에 닿습니다. 한쪽이 열린 ㅁ 테두리로 '틀을 넘어선 성취'를 표현했습니다.</p>
+    <p class="jamo">ㄹ 계단 · ㅣ·ㅡ 받침 · ㅇ 달 · 열린 ㅁ 테두리</p>
+    <div class="stage navy"><svg class="big"><use href="#mark-c"/></svg><div class="sizes"><svg><use href="#mark-c"/></svg><svg><use href="#mark-c"/></svg><svg><use href="#mark-c"/></svg></div></div>
+    <div class="stage ivory"><svg class="big"><use href="#mark-c"/></svg><div class="sizes"><svg><use href="#mark-c"/></svg><svg><use href="#mark-c"/></svg><svg><use href="#mark-c"/></svg></div></div>
+    <div class="lockup navy"><svg style="color:#c6a463"><use href="#mark-c"/></svg><div><strong>행정사사무소 이룸</strong><small>IROOM ADMINISTRATIVE OFFICE</small></div></div>
+  </div>
+</div>
+</body>
+</html>
