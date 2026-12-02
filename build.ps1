@@ -1,94 +1,145 @@
-﻿# 하위 페이지 조립 스크립트
-# - 공통 헤더·모바일 메뉴·푸터는 index.html 에서 그대로 가져옵니다 (메뉴는 index.html 한 곳만 고치면 됨).
-# - 본문은 src/pages/<주소>.html 에 씁니다. 맨 위 <!--meta ... --> 에 title / description / group 을 적습니다.
-# - 본문 안의 {{SUBNAV}} 자리에 같은 분야의 메뉴 띠가 들어갑니다.
+﻿# 하위 페이지 조립 스크립트 (다국어)
+# - 언어마다 공통 헤더·모바일 메뉴·푸터를 그 언어의 첫 화면에서 가져옵니다.
+#     한국어: index.html        → 결과: /<주소>.html
+#     영어  : en/index.html     → 결과: /en/<주소>.html
+# - 본문은 한국어 src/pages/<주소>.html, 영어 src/en/pages/<주소>.html 에 씁니다.
+#   맨 위 <!--meta ... --> 에 title / description / group / cta_title / cta_desc 를 적습니다.
+# - 본문 안의 {{SUBNAV}} 자리에 같은 분야의 메뉴 띠, {{CTA}} 자리에 상담 안내가 들어갑니다.
+# - 오른쪽 위 언어 선택 목록은 같은 페이지의 다른 언어 주소로 자동 연결됩니다.
+# 새 언어를 넣을 때: $langs 에 한 줄 추가 + <언어>/index.html + src/<언어>/pages/ 를 만들면 됩니다.
 # 실행:  powershell -ExecutionPolicy Bypass -File build.ps1
 
 $ErrorActionPreference = 'Stop'
 $root = $PSScriptRoot
 $utf8 = New-Object Text.UTF8Encoding $false
-
-# 분야별 메뉴 띠 (주소 | 이름)
-$groups = @{
-  investment = @{ label = 'INVESTMENT'; aria = '외국인투자·외환 업무'; items = @(
-    'fdi-establishment|외국인투자법인 설립',
-    'branch-liaison|지점 · 연락사무소 설치',
-    'investor-visa|투자 · 주재원 비자',
-    'investment-immigration|투자이민',
-    'foreign-exchange|외국환거래 신고'
-  ) }
-  animal = @{ label = 'ANIMAL'; aria = '동물인허가 업무'; items = @(
-    'animal-quasi-drug|동물용 의약외품 · 의료기기',
-    'feed-manufacturing|사료제조업 · 성분등록',
-    'animal-business|동물영업 허가 · 등록',
-    'animal-welfare|동물복지인증'
-  ) }
-  immigration = @{ label = 'VISA'; aria = '출입국·비자 업무'; items = @(
-    'visa-work|취업비자',
-    'visa-marriage|결혼비자 · 혼인귀화',
-    'visa-residence|거주 · 영주권',
-    'visa-overseas-korean|재외동포 · 국적',
-    'visa-violation|사범심사 · 행정심판',
-    'visa-usa|미국비자'
-  ) }
-  healthcare = @{ label = 'HEALTHCARE'; aria = '의료·요양 업무'; items = @(
-    'medical-corporation|의료법인 설립',
-    'medical-device|의료기기 · GMP',
-    'kahf|KAHF 인증',
-    'foreign-patient|외국인환자유치업',
-    'elderly-care|요양시설 · 장기요양기관'
-  ) }
-  welfare = @{ label = 'WELFARE'; aria = '보훈·복지 업무'; items = @(
-    'national-merit|국가유공자 등록',
-    'veterans-review|보훈심사 · 이의신청',
-    'national-cemetery|국립묘지 안장',
-    'disability-registration|장애인 등록'
-  ) }
-  corporate = @{ label = 'CORPORATE'; aria = '법인행정 업무'; items = @(
-    'g2b-registration|나라장터 등록',
-    'direct-production|직접생산확인',
-    'excellent-product|우수조달 · 혁신제품 · MAS',
-    'venture-innobiz|벤처 · 이노비즈 · 메인비즈',
-    'rnd-lab|기업부설연구소',
-    'social-enterprise|여성 · 장애인 · 사회적기업',
-    'sobujang-root|소부장 · 뿌리기업',
-    'iso-certification|ISO 인증'
-  ) }
-}
-
 $site = 'https://iroom-admin.com'
-$sitemapUrls = @()
-$groupNames = @{
-  investment = '외국인투자·외환'; animal = '동물인허가'; immigration = '출입국·비자'
-  healthcare = '의료·요양'; welfare = '보훈·복지'; corporate = '법인행정'
+
+# ---- 언어 설정 ----
+$langs = [ordered]@{
+  ko = @{
+    dir = ''; label = '한국어'; btn = 'KR'; htmlLang = 'ko'; ogLocale = 'ko_KR'
+    siteName = '행정사사무소 이룸'; home = '홈'
+    telText = '010-2518-1363'; ctaButton = '온라인 무료상담 신청'
+    groupNames = @{ investment = '외국인투자·외환'; animal = '동물인허가'; immigration = '출입국·비자'; healthcare = '의료·요양'; welfare = '보훈·복지'; corporate = '법인행정' }
+    groupAria  = @{ investment = '외국인투자·외환 업무'; animal = '동물인허가 업무'; immigration = '출입국·비자 업무'; healthcare = '의료·요양 업무'; welfare = '보훈·복지 업무'; corporate = '법인행정 업무' }
+    names = @{
+      'fdi-establishment' = '외국인투자법인 설립'; 'branch-liaison' = '지점 · 연락사무소 설치'; 'investor-visa' = '투자 · 주재원 비자'
+      'investment-immigration' = '투자이민'; 'foreign-exchange' = '외국환거래 신고'
+      'animal-quasi-drug' = '동물용 의약외품 · 의료기기'; 'feed-manufacturing' = '사료제조업 · 성분등록'; 'animal-business' = '동물영업 허가 · 등록'; 'animal-welfare' = '동물복지인증'
+      'visa-work' = '취업비자'; 'visa-marriage' = '결혼비자 · 혼인귀화'; 'visa-residence' = '거주 · 영주권'; 'visa-overseas-korean' = '재외동포 · 국적'; 'visa-violation' = '사범심사 · 행정심판'; 'visa-usa' = '미국비자'
+      'medical-corporation' = '의료법인 설립'; 'medical-device' = '의료기기 · GMP'; 'kahf' = 'KAHF 인증'; 'foreign-patient' = '외국인환자유치업'; 'elderly-care' = '요양시설 · 장기요양기관'
+      'national-merit' = '국가유공자 등록'; 'veterans-review' = '보훈심사 · 이의신청'; 'national-cemetery' = '국립묘지 안장'; 'disability-registration' = '장애인 등록'
+      'g2b-registration' = '나라장터 등록'; 'direct-production' = '직접생산확인'; 'excellent-product' = '우수조달 · 혁신제품 · MAS'; 'venture-innobiz' = '벤처 · 이노비즈 · 메인비즈'
+      'rnd-lab' = '기업부설연구소'; 'social-enterprise' = '여성 · 장애인 · 사회적기업'; 'sobujang-root' = '소부장 · 뿌리기업'; 'iso-certification' = 'ISO 인증'
+    }
+  }
+  en = @{
+    dir = 'en'; label = 'English'; btn = 'EN'; htmlLang = 'en'; ogLocale = 'en_US'
+    siteName = 'IROOM Administrative Office'; home = 'Home'
+    telText = '+82-10-2518-1363'; ctaButton = 'Request a Free Consultation Online'
+    groupNames = @{ investment = 'Foreign Investment & FX'; animal = 'Animal Licensing'; immigration = 'Immigration & Visa'; healthcare = 'Healthcare & Care'; welfare = 'Veterans & Welfare'; corporate = 'Corporate Affairs' }
+    groupAria  = @{ investment = 'Foreign investment & FX services'; animal = 'Animal licensing services'; immigration = 'Immigration & visa services'; healthcare = 'Healthcare & care services'; welfare = 'Veterans & welfare services'; corporate = 'Corporate affairs services' }
+    names = @{
+      'fdi-establishment' = 'Foreign-Invested Company'; 'branch-liaison' = 'Branch · Liaison Office'; 'investor-visa' = 'Investor · Intra-Company Visa'
+      'investment-immigration' = 'Immigrant Investor'; 'foreign-exchange' = 'FX Reporting'
+      'animal-quasi-drug' = 'Veterinary Quasi-Drugs · Devices'; 'feed-manufacturing' = 'Feed Manufacturing'; 'animal-business' = 'Animal Business Licenses'; 'animal-welfare' = 'Animal Welfare Certification'
+      'visa-work' = 'Work Visas'; 'visa-marriage' = 'Marriage Visa · Naturalization'; 'visa-residence' = 'Residence · Permanent Residency'; 'visa-overseas-korean' = 'Overseas Koreans · Nationality'; 'visa-violation' = 'Violations · Appeals'; 'visa-usa' = 'U.S. Visas'
+      'medical-corporation' = 'Medical Corporation'; 'medical-device' = 'Medical Devices · GMP'; 'kahf' = 'KAHF Accreditation'; 'foreign-patient' = 'Foreign Patient Attraction'; 'elderly-care' = 'Elderly Care Facilities'
+      'national-merit' = 'National Merit Registration'; 'veterans-review' = 'Veterans Review · Appeals'; 'national-cemetery' = 'National Cemetery Burial'; 'disability-registration' = 'Disability Registration'
+      'g2b-registration' = 'KONEPS Registration'; 'direct-production' = 'Direct Production'; 'excellent-product' = 'Excellent · Innovative · MAS'; 'venture-innobiz' = 'Venture · Inno-Biz · Main-Biz'
+      'rnd-lab' = 'Corporate R&D Center'; 'social-enterprise' = 'Women · Disabled · Social Enterprises'; 'sobujang-root' = 'MPE · Root Industry'; 'iso-certification' = 'ISO Certification'
+    }
+  }
 }
 
-$index = [IO.File]::ReadAllText((Join-Path $root 'index.html'), [Text.Encoding]::UTF8)
-$shellStart = $index.IndexOf('  <!-- 이룸 마크')
-$mainStart  = $index.IndexOf('  <main>')
-$mainEnd    = $index.IndexOf('  </main>') + '  </main>'.Length
-$headerPart = $index.Substring($shellStart, $mainStart - $shellStart)
-$footerPart = $index.Substring($mainEnd)
+# 분야별 메뉴 띠 순서 (주소)
+$groups = [ordered]@{
+  investment  = @{ label = 'INVESTMENT'; items = @('fdi-establishment','branch-liaison','investor-visa','investment-immigration','foreign-exchange') }
+  animal      = @{ label = 'ANIMAL'; items = @('animal-quasi-drug','feed-manufacturing','animal-business','animal-welfare') }
+  immigration = @{ label = 'VISA'; items = @('visa-work','visa-marriage','visa-residence','visa-overseas-korean','visa-violation','visa-usa') }
+  healthcare  = @{ label = 'HEALTHCARE'; items = @('medical-corporation','medical-device','kahf','foreign-patient','elderly-care') }
+  welfare     = @{ label = 'WELFARE'; items = @('national-merit','veterans-review','national-cemetery','disability-registration') }
+  corporate   = @{ label = 'CORPORATE'; items = @('g2b-registration','direct-production','excellent-product','venture-innobiz','rnd-lab','social-enterprise','sobujang-root','iso-certification') }
+}
 
-Get-ChildItem (Join-Path $root 'src/pages') -Filter *.html | ForEach-Object {
-  $slug = $_.BaseName
-  $src  = [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8)
-  $m = [regex]::Match($src, '(?s)^\s*<!--meta(.*?)-->')
-  $meta = @{}
-  foreach ($line in ($m.Groups[1].Value -split "`n")) {
-    if ($line -match '^\s*(\w+)\s*:\s*(.+?)\s*$') { $meta[$Matches[1]] = $Matches[2] }
-  }
-  $body = $src.Substring($m.Length).Trim("`r", "`n")
+function Get-Prefix($code) { $d = $langs[$code].dir; if ($d) { "/$d" } else { '' } }
+function Get-PageUrl($code, $slug) {
+  $p = Get-Prefix $code
+  if ($slug) { "$site$p/$slug" } else { "$site$p/" }
+}
+function Get-SrcDir($code) {
+  if ($code -eq 'ko') { Join-Path $root 'src/pages' } else { Join-Path $root "src/$code/pages" }
+}
+function Test-PageExists($code, $slug) {
+  if (-not $slug) { return $true }
+  Test-Path (Join-Path (Get-SrcDir $code) "$slug.html")
+}
 
-  $g = $(if ($meta.group) { $groups[$meta.group] } else { $null })
-  if ($g) {
-    $lis = ($g.items | ForEach-Object {
-      $p = $_ -split '\|'
-      $cur = $(if ($p[0] -eq $slug) { ' aria-current="page"' } else { '' })
-      "          <li><a href=`"/$($p[0])`"$cur>$($p[1])</a></li>"
-    }) -join "`n"
-    $subnav = @"
-    <nav class="subnav" aria-label="$($g.aria)">
+# 언어 선택 목록: 같은 페이지의 다른 언어 주소로 연결 (그 언어 페이지가 없으면 그 언어 첫 화면)
+function Set-LangSwitch([string]$html, [string]$cur, [string]$slug) {
+  $items = @(foreach ($code in $langs.Keys) {
+    $p = Get-Prefix $code
+    $href = $(if ($slug -and (Test-PageExists $code $slug)) { "$p/$slug" } else { "$p/" })
+    $currentAttr = $(if ($code -eq $cur) { ' aria-current="true"' } else { '' })
+    "            <li><a href=`"$href`" lang=`"$($langs[$code].htmlLang)`" hreflang=`"$($langs[$code].htmlLang)`"$currentAttr>$($langs[$code].label)</a></li>"
+  })
+  $list = "<ul class=`"lang__list`">`n" + ($items -join "`n") + "`n          </ul>"
+  $html = [regex]::Replace($html, '(?s)<ul class="lang__list">.*?</ul>', { param($m) $list })
+  $html = [regex]::Replace($html, '(?s)(<button class="lang__btn"[^>]*>\s*<svg.*?</svg>\s*)\w+(\s*</button>)', { param($m) $m.Groups[1].Value + $langs[$cur].btn + $m.Groups[2].Value })
+  return $html
+}
+
+# hreflang: 이 페이지가 있는 언어들 + x-default(한국어)
+function Get-Alternates([string]$slug) {
+  $lines = @(foreach ($code in $langs.Keys) {
+    if (Test-PageExists $code $slug) { "  <link rel=`"alternate`" hreflang=`"$($langs[$code].htmlLang)`" href=`"$(Get-PageUrl $code $slug)`" />" }
+  })
+  $lines += "  <link rel=`"alternate`" hreflang=`"x-default`" href=`"$(Get-PageUrl 'ko' $slug)`" />"
+  return ($lines -join "`n")
+}
+
+$sitemapUrls = @()
+
+foreach ($code in $langs.Keys) {
+  $L = $langs[$code]
+  $prefix = Get-Prefix $code
+  $outDir = $(if ($L.dir) { Join-Path $root $L.dir } else { $root })
+  $shellFile = Join-Path $outDir 'index.html'
+  if (-not (Test-Path $shellFile)) { Write-Host "skip $code (no index.html)"; continue }
+
+  # 첫 화면의 언어 목록도 최신으로 맞춤
+  $index = [IO.File]::ReadAllText($shellFile, [Text.Encoding]::UTF8)
+  $index = Set-LangSwitch $index $code ''
+  [IO.File]::WriteAllText($shellFile, $index, $utf8)
+  $sitemapUrls += (Get-PageUrl $code '')
+
+  $shellStart = $index.IndexOf('  <!-- 이룸 마크')
+  $mainStart  = $index.IndexOf('  <main>')
+  $mainEnd    = $index.IndexOf('  </main>') + '  </main>'.Length
+  $headerPart = $index.Substring($shellStart, $mainStart - $shellStart)
+  $footerPart = $index.Substring($mainEnd)
+
+  $srcDir = Get-SrcDir $code
+  if (-not (Test-Path $srcDir)) { continue }
+
+  Get-ChildItem $srcDir -Filter *.html | ForEach-Object {
+    $slug = $_.BaseName
+    $src  = [IO.File]::ReadAllText($_.FullName, [Text.Encoding]::UTF8)
+    $m = [regex]::Match($src, '(?s)^\s*<!--meta(.*?)-->')
+    $meta = @{}
+    foreach ($line in ($m.Groups[1].Value -split "`n")) {
+      if ($line -match '^\s*(\w+)\s*:\s*(.+?)\s*$') { $meta[$Matches[1]] = $Matches[2] }
+    }
+    $body = $src.Substring($m.Length).Trim("`r", "`n")
+
+    $g = $(if ($meta.group) { $groups[$meta.group] } else { $null })
+    if ($g) {
+      $lis = ($g.items | ForEach-Object {
+        $cur = $(if ($_ -eq $slug) { ' aria-current="page"' } else { '' })
+        "          <li><a href=`"$prefix/$_`"$cur>$($L.names[$_].Replace('&','&amp;'))</a></li>"
+      }) -join "`n"
+      $subnav = @"
+    <nav class="subnav" aria-label="$($L.groupAria[$meta.group].Replace('&','&amp;'))">
       <div class="container">
         <ul>
           <li class="subnav__label">$($g.label)</li>
@@ -97,11 +148,11 @@ $lis
       </div>
     </nav>
 "@
-    $body = $body.Replace('    {{SUBNAV}}', $subnav)
-  }
+      $body = $body.Replace('    {{SUBNAV}}', $subnav)
+    }
 
-  if ($body.Contains('{{CTA}}')) {
-    $cta = @"
+    if ($body.Contains('{{CTA}}')) {
+      $cta = @"
     <!-- ============ CONTACT CTA ============ -->
     <section class="cta" id="contact">
       <div class="container cta__inner">
@@ -111,36 +162,38 @@ $lis
           <p class="cta__desc reveal">$($meta.cta_desc)</p>
         </div>
         <div class="cta__box reveal">
-          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>010-2518-1363</strong></a>
+          <a href="tel:+821025181363" class="cta__tel"><span>TEL</span><strong>$($L.telText)</strong></a>
           <div class="messengers">
             <a href="#" class="msg msg--kakao">KakaoTalk</a>
             <a href="#" class="msg msg--wechat">WeChat</a>
             <a href="#" class="msg msg--whatsapp">WhatsApp</a>
             <a href="#" class="msg msg--line">LINE</a>
           </div>
-          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">온라인 무료상담 신청 <span aria-hidden="true">→</span></a>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">$($L.ctaButton) <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
 "@
-    $body = $body.Replace('    {{CTA}}', $cta)
-  }
+      $body = $body.Replace('    {{CTA}}', $cta)
+    }
 
-  # ---- 검색엔진 · 공유용 정보 ----
-  $url = "$site/$slug"
-  $fullTitle = "$($meta.title) | 행정사사무소 이룸"
-  $robots = $(if ($meta.robots) { $meta.robots } else { 'index, follow' })
-  $crumbs = @(@{ n = '홈'; u = "$site/" })
-  if ($meta.group -and $groupNames[$meta.group]) { $crumbs += @{ n = $groupNames[$meta.group]; u = "$site/#$($meta.group)" } }
-  $crumbs += @{ n = $meta.title; u = $url }
-  $pos = 0
-  $crumbJson = ($crumbs | ForEach-Object { $pos++; "{`"@type`":`"ListItem`",`"position`":$pos,`"name`":`"$($_.n)`",`"item`":`"$($_.u)`"}" }) -join ','
-  $seo = @"
+    # ---- 검색엔진 · 공유용 정보 ----
+    $url = Get-PageUrl $code $slug
+    $fullTitle = "$($meta.title) | $($L.siteName)"
+    $robots = $(if ($meta.robots) { $meta.robots } else { 'index, follow' })
+    $crumbs = @(@{ n = $L.home; u = (Get-PageUrl $code '') })
+    if ($meta.group -and $L.groupNames[$meta.group]) { $crumbs += @{ n = $L.groupNames[$meta.group]; u = "$site$prefix/#$($meta.group)" } }
+    $crumbs += @{ n = $meta.title; u = $url }
+    $pos = 0
+    $crumbJson = ($crumbs | ForEach-Object { $pos++; "{`"@type`":`"ListItem`",`"position`":$pos,`"name`":`"$(($_.n -replace '&amp;','&') -replace '"','\"')`",`"item`":`"$($_.u)`"}" }) -join ','
+    $alternates = $(if ($slug -ne '404') { Get-Alternates $slug } else { '' })
+    $seo = @"
   <meta name="robots" content="$robots" />
   <link rel="canonical" href="$url" />
+$alternates
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="행정사사무소 이룸" />
-  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="$($L.siteName)" />
+  <meta property="og:locale" content="$($L.ogLocale)" />
   <meta property="og:title" content="$fullTitle" />
   <meta property="og:description" content="$($meta.description)" />
   <meta property="og:url" content="$url" />
@@ -157,11 +210,11 @@ $lis
   <meta name="theme-color" content="#09111e" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[$crumbJson]}</script>
 "@
-  if ($slug -ne '404') { $sitemapUrls += $url }
+    if ($slug -ne '404') { $sitemapUrls += $url }
 
-  $head = @"
+    $head = @"
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="$($L.htmlLang)">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -179,15 +232,21 @@ $seo
 <body class="is-sub">
 
 "@
-  $page = $head + $headerPart + $body + "`n" + $footerPart
-  [IO.File]::WriteAllText((Join-Path $root "$slug.html"), $page, $utf8)
-  Write-Host "built $slug.html"
+    $header = Set-LangSwitch $headerPart $code $slug
+    $page = $head + $header + $body + "`n" + $footerPart
+    [IO.File]::WriteAllText((Join-Path $outDir "$slug.html"), $page, $utf8)
+    Write-Host "built $($L.dir)/$slug.html"
+  }
 }
 
 # ---- 사이트맵 (sitemap.xml) ----
 $today = (Get-Date).ToString('yyyy-MM-dd')
-$entries = @("  <url><loc>$site/</loc><lastmod>$today</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>")
-$entries += ($sitemapUrls | Sort-Object | ForEach-Object { "  <url><loc>$_</loc><lastmod>$today</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>" })
+$entries = $sitemapUrls | Sort-Object -Unique | ForEach-Object {
+  $isHome = $_ -match '/$'
+  $freq = $(if ($isHome) { 'weekly' } else { 'monthly' })
+  $prio = $(if ($_ -eq "$site/") { '1.0' } elseif ($isHome) { '0.9' } else { '0.8' })
+  "  <url><loc>$_</loc><lastmod>$today</lastmod><changefreq>$freq</changefreq><priority>$prio</priority></url>"
+}
 $xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($entries -join "`n") + "`n</urlset>`n"
 [IO.File]::WriteAllText((Join-Path $root 'sitemap.xml'), $xml, $utf8)
-Write-Host "built sitemap.xml ($($entries.Count) urls)"
+Write-Host "built sitemap.xml ($(@($entries).Count) urls)"

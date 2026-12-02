@@ -39,7 +39,8 @@
   const setMenu = (open) => {
     body.classList.toggle('menu-open', open);
     toggle.setAttribute('aria-expanded', open);
-    toggle.setAttribute('aria-label', open ? '메뉴 닫기' : '메뉴 열기');
+    const ko = (root.lang || 'ko').startsWith('ko');
+    toggle.setAttribute('aria-label', open ? (ko ? '메뉴 닫기' : 'Close menu') : (ko ? '메뉴 열기' : 'Open menu'));
     drawer.setAttribute('aria-hidden', !open);
   };
   toggle.addEventListener('click', () => setMenu(!body.classList.contains('menu-open')));

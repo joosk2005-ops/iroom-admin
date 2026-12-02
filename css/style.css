@@ -534,3 +534,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .floating__btn { width: 56px; height: 56px; font-size: 10px; }
   .floating__btn svg { width: 19px; height: 19px; }
 }
+
+/* ---- English pages: longer words need a little more room ---- */
+html[lang="en"] .btn { height: auto; min-height: 56px; padding-top: 10px; padding-bottom: 10px; line-height: 1.3; text-align: center; }
+@media (max-width: 560px) {
+  html[lang="en"] .btn { min-height: 52px; }
+  html[lang="en"] .header__util { gap: 6px; }
+  html[lang="en"] .logo { gap: 10px; }
+  html[lang="en"] .logo__text strong { font-size: 13.5px; letter-spacing: 0; }
+  html[lang="en"] .logo__text small { font-size: 10px; }
+}
