@@ -56,6 +56,13 @@ $groups = @{
   ) }
 }
 
+$site = 'https://iroom-admin.com'
+$sitemapUrls = @()
+$groupNames = @{
+  investment = '외국인투자·외환'; animal = '동물인허가'; immigration = '출입국·비자'
+  healthcare = '의료·요양'; welfare = '보훈·복지'; corporate = '법인행정'
+}
+
 $index = [IO.File]::ReadAllText((Join-Path $root 'index.html'), [Text.Encoding]::UTF8)
 $shellStart = $index.IndexOf('  <!-- 이룸 마크')
 $mainStart  = $index.IndexOf('  <main>')
@@ -119,14 +126,48 @@ $lis
     $body = $body.Replace('    {{CTA}}', $cta)
   }
 
+  # ---- 검색엔진 · 공유용 정보 ----
+  $url = "$site/$slug"
+  $fullTitle = "$($meta.title) | 행정사사무소 이룸"
+  $robots = $(if ($meta.robots) { $meta.robots } else { 'index, follow' })
+  $crumbs = @(@{ n = '홈'; u = "$site/" })
+  if ($meta.group -and $groupNames[$meta.group]) { $crumbs += @{ n = $groupNames[$meta.group]; u = "$site/#$($meta.group)" } }
+  $crumbs += @{ n = $meta.title; u = $url }
+  $pos = 0
+  $crumbJson = ($crumbs | ForEach-Object { $pos++; "{`"@type`":`"ListItem`",`"position`":$pos,`"name`":`"$($_.n)`",`"item`":`"$($_.u)`"}" }) -join ','
+  $seo = @"
+  <meta name="robots" content="$robots" />
+  <link rel="canonical" href="$url" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="행정사사무소 이룸" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="$fullTitle" />
+  <meta property="og:description" content="$($meta.description)" />
+  <meta property="og:url" content="$url" />
+  <meta property="og:image" content="$site/assets/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="$fullTitle" />
+  <meta name="twitter:description" content="$($meta.description)" />
+  <meta name="twitter:image" content="$site/assets/og-image.png" />
+  <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <meta name="theme-color" content="#09111e" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[$crumbJson]}</script>
+"@
+  if ($slug -ne '404') { $sitemapUrls += $url }
+
   $head = @"
 <!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>$($meta.title) | 행정사사무소 이룸</title>
+  <title>$fullTitle</title>
   <meta name="description" content="$($meta.description)" />
+$seo
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
@@ -142,3 +183,11 @@ $lis
   [IO.File]::WriteAllText((Join-Path $root "$slug.html"), $page, $utf8)
   Write-Host "built $slug.html"
 }
+
+# ---- 사이트맵 (sitemap.xml) ----
+$today = (Get-Date).ToString('yyyy-MM-dd')
+$entries = @("  <url><loc>$site/</loc><lastmod>$today</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>")
+$entries += ($sitemapUrls | Sort-Object | ForEach-Object { "  <url><loc>$_</loc><lastmod>$today</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>" })
+$xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($entries -join "`n") + "`n</urlset>`n"
+[IO.File]::WriteAllText((Join-Path $root 'sitemap.xml'), $xml, $utf8)
+Write-Host "built sitemap.xml ($($entries.Count) urls)"
