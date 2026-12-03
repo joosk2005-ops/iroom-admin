@@ -54,7 +54,7 @@ $langs = [ordered]@{
     dir = 'zh'; label = '中文'; btn = 'CN'; htmlLang = 'zh-CN'; ogLocale = 'zh_CN'
     siteName = 'IROOM 行政士事务所'; home = '首页'
     telText = '+82-10-2518-1363'; ctaButton = '在线免费咨询'
-    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />'
+    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
     groupNames = @{ investment = '外商投资·外汇'; animal = '动物相关许可'; immigration = '出入境·签证'; healthcare = '医疗·养老'; welfare = '报勋·福利'; corporate = '企业行政' }
     groupAria  = @{ investment = '外商投资·外汇业务'; animal = '动物相关许可业务'; immigration = '出入境·签证业务'; healthcare = '医疗·养老业务'; welfare = '报勋·福利业务'; corporate = '企业行政业务' }
     names = @{
@@ -66,6 +66,24 @@ $langs = [ordered]@{
       'national-merit' = '国家有功者登记'; 'veterans-review' = '报勋审查 · 异议申请'; 'national-cemetery' = '国立墓地安葬'; 'disability-registration' = '残疾人登记'
       'g2b-registration' = '政府采购平台注册'; 'direct-production' = '直接生产确认'; 'excellent-product' = '优秀采购 · 创新产品 · MAS'; 'venture-innobiz' = '风险企业 · Inno-Biz · Main-Biz'
       'rnd-lab' = '企业附设研究所'; 'social-enterprise' = '女性 · 残疾人 · 社会企业'; 'sobujang-root' = '材料零部件装备 · 根基企业'; 'iso-certification' = 'ISO认证'
+    }
+  }
+  ja = @{
+    dir = 'ja'; label = '日本語'; btn = 'JP'; htmlLang = 'ja'; ogLocale = 'ja_JP'
+    siteName = 'IROOM 行政士事務所'; home = 'ホーム'
+    telText = '+82-10-2518-1363'; ctaButton = 'オンライン無料相談'
+    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
+    groupNames = @{ investment = '外国人投資・外為'; animal = '動物関連許認可'; immigration = '出入国・ビザ'; healthcare = '医療・介護'; welfare = '報勲・福祉'; corporate = '法人行政' }
+    groupAria  = @{ investment = '外国人投資・外為業務'; animal = '動物関連許認可業務'; immigration = '出入国・ビザ業務'; healthcare = '医療・介護業務'; welfare = '報勲・福祉業務'; corporate = '法人行政業務' }
+    names = @{
+      'fdi-establishment' = '外国人投資法人設立'; 'branch-liaison' = '支店 · 駐在員事務所'; 'investor-visa' = '投資 · 駐在ビザ'
+      'investment-immigration' = '投資移民'; 'foreign-exchange' = '外国為替取引申告'
+      'animal-quasi-drug' = '動物用医薬部外品 · 医療機器'; 'feed-manufacturing' = '飼料製造業 · 成分登録'; 'animal-business' = '動物営業許可 · 登録'; 'animal-welfare' = '動物福祉認証'
+      'visa-work' = '就労ビザ'; 'visa-marriage' = '結婚ビザ · 婚姻帰化'; 'visa-residence' = '居住 · 永住権'; 'visa-overseas-korean' = '在外同胞 · 国籍'; 'visa-violation' = '違反審査 · 行政審判'; 'visa-usa' = '米国ビザ'
+      'medical-corporation' = '医療法人設立'; 'medical-device' = '医療機器 · GMP'; 'kahf' = 'KAHF認証'; 'foreign-patient' = '外国人患者誘致業登録'; 'elderly-care' = '介護施設 · 長期療養機関'
+      'national-merit' = '国家有功者登録'; 'veterans-review' = '報勲審査 · 異議申立て'; 'national-cemetery' = '国立墓地への安葬'; 'disability-registration' = '障害者登録'
+      'g2b-registration' = '電子調達システム登録'; 'direct-production' = '直接生産確認'; 'excellent-product' = '優秀調達 · 革新製品 · MAS'; 'venture-innobiz' = 'ベンチャー · Inno-Biz · Main-Biz'
+      'rnd-lab' = '企業付設研究所'; 'social-enterprise' = '女性 · 障害者 · 社会的企業'; 'sobujang-root' = '素材部品装備 · 基盤産業企業'; 'iso-certification' = 'ISO認証'
     }
   }
 }
