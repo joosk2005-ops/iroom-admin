@@ -50,6 +50,24 @@ $langs = [ordered]@{
       'rnd-lab' = 'Corporate R&D Center'; 'social-enterprise' = 'Women · Disabled · Social Enterprises'; 'sobujang-root' = 'MPE · Root Industry'; 'iso-certification' = 'ISO Certification'
     }
   }
+  zh = @{
+    dir = 'zh'; label = '中文'; btn = 'CN'; htmlLang = 'zh-CN'; ogLocale = 'zh_CN'
+    siteName = 'IROOM 行政士事务所'; home = '首页'
+    telText = '+82-10-2518-1363'; ctaButton = '在线免费咨询'
+    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" />'
+    groupNames = @{ investment = '外商投资·外汇'; animal = '动物相关许可'; immigration = '出入境·签证'; healthcare = '医疗·养老'; welfare = '报勋·福利'; corporate = '企业行政' }
+    groupAria  = @{ investment = '外商投资·外汇业务'; animal = '动物相关许可业务'; immigration = '出入境·签证业务'; healthcare = '医疗·养老业务'; welfare = '报勋·福利业务'; corporate = '企业行政业务' }
+    names = @{
+      'fdi-establishment' = '外商投资企业设立'; 'branch-liaison' = '分公司 · 代表处'; 'investor-visa' = '投资 · 驻在签证'
+      'investment-immigration' = '投资移民'; 'foreign-exchange' = '外汇交易申报'
+      'animal-quasi-drug' = '动物用医药外品 · 器械'; 'feed-manufacturing' = '饲料生产 · 成分登记'; 'animal-business' = '动物营业许可 · 登记'; 'animal-welfare' = '动物福利认证'
+      'visa-work' = '工作签证'; 'visa-marriage' = '结婚签证 · 婚姻入籍'; 'visa-residence' = '居住 · 永住权'; 'visa-overseas-korean' = '在外同胞 · 国籍'; 'visa-violation' = '违法审查 · 行政复议'; 'visa-usa' = '美国签证'
+      'medical-corporation' = '医疗法人设立'; 'medical-device' = '医疗器械 · GMP'; 'kahf' = 'KAHF认证'; 'foreign-patient' = '外国患者招揽登记'; 'elderly-care' = '养老机构 · 长期护理'
+      'national-merit' = '国家有功者登记'; 'veterans-review' = '报勋审查 · 异议申请'; 'national-cemetery' = '国立墓地安葬'; 'disability-registration' = '残疾人登记'
+      'g2b-registration' = '政府采购平台注册'; 'direct-production' = '直接生产确认'; 'excellent-product' = '优秀采购 · 创新产品 · MAS'; 'venture-innobiz' = '风险企业 · Inno-Biz · Main-Biz'
+      'rnd-lab' = '企业附设研究所'; 'social-enterprise' = '女性 · 残疾人 · 社会企业'; 'sobujang-root' = '材料零部件装备 · 根基企业'; 'iso-certification' = 'ISO认证'
+    }
+  }
 }
 
 # 분야별 메뉴 띠 순서 (주소)
@@ -225,6 +243,7 @@ $seo
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+$($L.extraHead)
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
   <link rel="stylesheet" href="/css/style.css" />
   <link rel="stylesheet" href="/css/sub.css" />

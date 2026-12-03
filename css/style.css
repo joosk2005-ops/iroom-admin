@@ -544,3 +544,10 @@ html[lang="en"] .btn { height: auto; min-height: 56px; padding-top: 10px; paddin
   html[lang="en"] .logo__text strong { font-size: 13.5px; letter-spacing: 0; }
   html[lang="en"] .logo__text small { font-size: 10px; }
 }
+
+/* ---- Chinese pages: Simplified Chinese fonts ---- */
+html[lang="zh-CN"] {
+  --serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --sans: "Pretendard Variable", Pretendard, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+}
+html[lang="zh-CN"] body { word-break: normal; line-break: strict; }
