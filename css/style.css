@@ -558,3 +558,13 @@ html[lang="ja"] {
   --sans: "Pretendard Variable", Pretendard, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, "Noto Sans JP", sans-serif;
 }
 html[lang="ja"] body { word-break: normal; line-break: strict; }
+
+/* ---- Messenger QR popup ---- */
+.qr-modal { position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(5, 10, 20, .7); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+.qr-modal.is-open { opacity: 1; visibility: visible; }
+.qr-modal__box { position: relative; width: 100%; max-width: 340px; padding: 36px 28px 28px; background: #fff; border-radius: 12px; text-align: center; color: var(--ink); }
+.qr-modal__close { position: absolute; top: 8px; right: 12px; width: 36px; height: 36px; font-size: 26px; line-height: 1; color: var(--ink-3); }
+.qr-modal__title { font-family: var(--latin); font-size: 22px; font-weight: 600; letter-spacing: .04em; }
+.qr-modal__img { display: block; width: 240px; height: 240px; margin: 16px auto 12px; }
+.qr-modal__desc { font-size: 14px; color: var(--ink-2); margin-bottom: 16px; }
+.qr-modal__open[hidden] { display: none; }

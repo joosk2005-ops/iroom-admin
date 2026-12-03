@@ -61,6 +61,44 @@
     langBtn.setAttribute('aria-expanded', false);
   });
 
+  /* Messenger buttons: QR popup on desktop (and always for WeChat), open the app directly on phones */
+  const qrText = {
+    ko: { scan: '휴대폰 카메라로 QR 코드를 스캔하세요', wechat: 'WeChat 앱에서 QR 코드를 스캔하세요', open: '앱으로 바로 열기', close: '닫기' },
+    en: { scan: 'Scan the QR code with your phone camera', wechat: 'Scan the QR code in the WeChat app', open: 'Open in app', close: 'Close' },
+    zh: { scan: '请用手机相机扫描二维码', wechat: '请在微信中扫描二维码', open: '在应用中打开', close: '关闭' },
+    ja: { scan: 'スマートフォンのカメラでQRコードを読み取ってください', wechat: 'WeChatアプリでQRコードを読み取ってください', open: 'アプリで開く', close: '閉じる' }
+  }[(root.lang || 'ko').slice(0, 2)] || null;
+  const isPhone = () => window.matchMedia('(max-width: 820px)').matches && 'ontouchstart' in window;
+  let qrModal;
+  const openQr = (a) => {
+    const t = qrText || { scan: '', wechat: '', open: 'Open', close: 'Close' };
+    const isWechat = a.classList.contains('msg--wechat');
+    if (!qrModal) {
+      qrModal = document.createElement('div');
+      qrModal.className = 'qr-modal';
+      qrModal.innerHTML = '<div class="qr-modal__box" role="dialog" aria-modal="true"><button type="button" class="qr-modal__close"></button><p class="qr-modal__title"></p><img class="qr-modal__img" alt="" width="240" height="240" /><p class="qr-modal__desc"></p><a class="btn btn--gold btn--block qr-modal__open" target="_blank" rel="noopener"></a></div>';
+      document.body.appendChild(qrModal);
+      qrModal.addEventListener('click', (e) => { if (e.target === qrModal || e.target.closest('.qr-modal__close')) qrModal.classList.remove('is-open'); });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') qrModal.classList.remove('is-open'); });
+    }
+    const name = a.textContent.trim();
+    qrModal.querySelector('.qr-modal__close').textContent = '×';
+    qrModal.querySelector('.qr-modal__close').setAttribute('aria-label', t.close);
+    qrModal.querySelector('.qr-modal__title').textContent = name;
+    const img = qrModal.querySelector('.qr-modal__img');
+    img.src = a.dataset.qr; img.alt = name + ' QR';
+    qrModal.querySelector('.qr-modal__desc').textContent = isWechat ? t.wechat : t.scan;
+    const open = qrModal.querySelector('.qr-modal__open');
+    open.hidden = isWechat;
+    open.href = a.href; open.textContent = t.open;
+    qrModal.classList.add('is-open');
+  };
+  document.querySelectorAll('.msg[data-qr]').forEach((a) => a.addEventListener('click', (e) => {
+    if (isPhone() && !a.classList.contains('msg--wechat')) return; // let the phone open the app
+    e.preventDefault();
+    openQr(a);
+  }));
+
   /* FAQ: only one open at a time */
   const accs = document.querySelectorAll('.acc');
   accs.forEach((d) => d.addEventListener('toggle', () => {
