@@ -568,3 +568,13 @@ html[lang="ja"] body { word-break: normal; line-break: strict; }
 .qr-modal__img { display: block; width: 240px; height: 240px; margin: 16px auto 12px; }
 .qr-modal__desc { font-size: 14px; color: var(--ink-2); margin-bottom: 16px; }
 .qr-modal__open[hidden] { display: none; }
+
+/* Consultation language note under the messenger buttons */
+.cta__lang { margin: -10px 0 18px; font-size: 13px; color: rgba(255,255,255,.55); text-align: center; letter-spacing: .01em; }
+
+/* ---- Traditional Chinese pages (Taiwan · Hong Kong) ---- */
+html[lang="zh-TW"] {
+  --serif: "Noto Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
+  --sans: "Pretendard Variable", Pretendard, "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif;
+}
+html[lang="zh-TW"] body { word-break: normal; line-break: strict; }

@@ -4,3 +4,4 @@ exclude:
   - build.ps1
   - logo-preview.html
   - README.md
+  - tools

@@ -5,6 +5,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/" />
     <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
@@ -14,6 +15,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-business" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-business" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-business" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-business" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -23,6 +25,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -32,6 +35,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-welfare" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -41,8 +45,29 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/branch-liaison" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/column/fdi-company-setup-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
@@ -50,6 +75,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/direct-production" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/direct-production" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/direct-production" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/direct-production" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/direct-production" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -59,6 +85,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/disability-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/disability-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/disability-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/disability-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/disability-registration" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -68,6 +95,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/elderly-care" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/elderly-care" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/elderly-care" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/elderly-care" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/elderly-care" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -77,6 +105,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/" />
     <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
@@ -86,6 +115,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-business" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-business" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-business" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-business" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -95,6 +125,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -104,6 +135,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-welfare" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -113,8 +145,29 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/branch-liaison" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/en/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/en/column/fdi-company-setup-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
@@ -122,6 +175,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/direct-production" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/direct-production" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/direct-production" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/direct-production" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/direct-production" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -131,6 +185,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/disability-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/disability-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/disability-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/disability-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/disability-registration" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -140,6 +195,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/elderly-care" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/elderly-care" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/elderly-care" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/elderly-care" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/elderly-care" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -149,6 +205,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/excellent-product" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/excellent-product" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/excellent-product" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/excellent-product" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/excellent-product" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -158,6 +215,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/fdi-establishment" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -167,6 +225,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/feed-manufacturing" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -176,6 +235,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-exchange" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -185,6 +245,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-patient" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -194,6 +255,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/g2b-registration" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -203,6 +265,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/introduction" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/introduction" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/introduction" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/introduction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/introduction" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -212,6 +275,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investment-immigration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -221,6 +285,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investor-visa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investor-visa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investor-visa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investor-visa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investor-visa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -230,6 +295,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/iso-certification" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/iso-certification" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/iso-certification" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/iso-certification" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/iso-certification" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -239,6 +305,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/kahf" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/kahf" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/kahf" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/kahf" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/kahf" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -248,6 +315,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-corporation" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -257,6 +325,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-device" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-device" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-device" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-device" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-device" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -266,6 +335,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-cemetery" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -275,6 +345,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-merit" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-merit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-merit" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-merit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-merit" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -284,6 +355,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/rnd-lab" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -293,6 +365,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/sobujang-root" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -302,6 +375,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/social-enterprise" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -311,6 +385,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/venture-innobiz" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -320,6 +395,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/veterans-review" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/veterans-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/veterans-review" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/veterans-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/veterans-review" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -329,6 +405,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-marriage" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -338,6 +415,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -347,6 +425,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-residence" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-residence" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-residence" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-residence" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-residence" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -356,6 +435,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-usa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-usa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-usa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-usa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-usa" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -365,6 +445,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-violation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-violation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-violation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-violation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-violation" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -374,6 +455,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-work" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-work" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-work" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-work" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-work" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -383,6 +465,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/excellent-product" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/excellent-product" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/excellent-product" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/excellent-product" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/excellent-product" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -392,6 +475,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/fdi-establishment" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -401,6 +485,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/feed-manufacturing" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -410,6 +495,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-exchange" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -419,6 +505,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-patient" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -428,6 +515,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/g2b-registration" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -437,6 +525,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/introduction" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/introduction" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/introduction" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/introduction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/introduction" />
     <lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -446,6 +535,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investment-immigration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -455,6 +545,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investor-visa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investor-visa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investor-visa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investor-visa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investor-visa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -464,6 +555,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/iso-certification" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/iso-certification" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/iso-certification" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/iso-certification" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/iso-certification" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -473,6 +565,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/" />
     <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
@@ -482,6 +575,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-business" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-business" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-business" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-business" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -491,6 +585,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -500,6 +595,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-welfare" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -509,8 +605,29 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/branch-liaison" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/ja/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/ja/column/fdi-company-setup-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
@@ -518,6 +635,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/direct-production" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/direct-production" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/direct-production" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/direct-production" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/direct-production" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -527,6 +645,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/disability-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/disability-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/disability-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/disability-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/disability-registration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -536,6 +655,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/elderly-care" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/elderly-care" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/elderly-care" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/elderly-care" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/elderly-care" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -545,6 +665,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/excellent-product" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/excellent-product" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/excellent-product" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/excellent-product" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/excellent-product" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -554,6 +675,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/fdi-establishment" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -563,6 +685,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/feed-manufacturing" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -572,6 +695,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-exchange" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -581,6 +705,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-patient" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -590,6 +715,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/g2b-registration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -599,6 +725,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/introduction" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/introduction" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/introduction" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/introduction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/introduction" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -608,6 +735,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investment-immigration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -617,6 +745,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investor-visa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investor-visa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investor-visa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investor-visa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investor-visa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -626,6 +755,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/iso-certification" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/iso-certification" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/iso-certification" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/iso-certification" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/iso-certification" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -635,6 +765,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/kahf" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/kahf" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/kahf" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/kahf" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/kahf" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -644,6 +775,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-corporation" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -653,6 +785,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-device" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-device" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-device" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-device" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-device" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -662,6 +795,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-cemetery" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -671,6 +805,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-merit" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-merit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-merit" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-merit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-merit" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -680,6 +815,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/rnd-lab" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -689,6 +825,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/sobujang-root" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -698,6 +835,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/social-enterprise" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -707,6 +845,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/venture-innobiz" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -716,6 +855,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/veterans-review" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/veterans-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/veterans-review" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/veterans-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/veterans-review" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -725,6 +865,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-marriage" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -734,6 +875,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -743,6 +885,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-residence" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-residence" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-residence" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-residence" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-residence" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -752,6 +895,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-usa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-usa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-usa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-usa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-usa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -761,6 +905,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-violation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-violation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-violation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-violation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-violation" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -770,6 +915,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-work" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-work" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-work" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-work" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-work" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -779,6 +925,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/kahf" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/kahf" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/kahf" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/kahf" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/kahf" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -788,6 +935,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-corporation" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -797,6 +945,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-device" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-device" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-device" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-device" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-device" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -806,6 +955,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-cemetery" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -815,6 +965,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-merit" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-merit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-merit" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-merit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-merit" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -824,6 +975,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/rnd-lab" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -833,6 +985,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/sobujang-root" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -842,6 +995,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/social-enterprise" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -851,6 +1005,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/venture-innobiz" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -860,6 +1015,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/veterans-review" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/veterans-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/veterans-review" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/veterans-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/veterans-review" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -869,6 +1025,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-marriage" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -878,6 +1035,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -887,6 +1045,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-residence" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-residence" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-residence" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-residence" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-residence" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -896,6 +1055,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-usa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-usa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-usa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-usa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-usa" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -905,6 +1065,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-violation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-violation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-violation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-violation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-violation" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -914,6 +1075,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-work" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-work" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-work" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-work" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-work" />
     <lastmod>2026-12-01</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -923,6 +1085,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/" />
     <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
@@ -932,6 +1095,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-business" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-business" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-business" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-business" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-business" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -941,6 +1105,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-quasi-drug" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-quasi-drug" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -950,6 +1115,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-welfare" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-welfare" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -959,8 +1125,29 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/branch-liaison" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/branch-liaison" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh/column/fdi-company-setup-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
   </url>
   <url>
@@ -968,6 +1155,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/direct-production" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/direct-production" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/direct-production" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/direct-production" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/direct-production" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -977,6 +1165,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/disability-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/disability-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/disability-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/disability-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/disability-registration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -986,6 +1175,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/elderly-care" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/elderly-care" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/elderly-care" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/elderly-care" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/elderly-care" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -995,6 +1185,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/excellent-product" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/excellent-product" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/excellent-product" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/excellent-product" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/excellent-product" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1004,6 +1195,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/fdi-establishment" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/fdi-establishment" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1013,6 +1205,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/feed-manufacturing" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/feed-manufacturing" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1022,6 +1215,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-exchange" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-exchange" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1031,6 +1225,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-patient" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-patient" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1040,6 +1235,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/g2b-registration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/g2b-registration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1049,6 +1245,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/introduction" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/introduction" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/introduction" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/introduction" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/introduction" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1058,6 +1255,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investment-immigration" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investment-immigration" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1067,6 +1265,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investor-visa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investor-visa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investor-visa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investor-visa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investor-visa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1076,6 +1275,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/iso-certification" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/iso-certification" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/iso-certification" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/iso-certification" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/iso-certification" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1085,6 +1285,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/kahf" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/kahf" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/kahf" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/kahf" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/kahf" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1094,6 +1295,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-corporation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-corporation" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1103,6 +1305,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-device" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-device" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-device" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-device" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-device" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1112,6 +1315,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-cemetery" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-cemetery" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1121,6 +1325,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-merit" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-merit" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-merit" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-merit" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-merit" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1130,6 +1335,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/rnd-lab" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/rnd-lab" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1139,6 +1345,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/sobujang-root" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/sobujang-root" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1148,6 +1355,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/social-enterprise" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/social-enterprise" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1157,6 +1365,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/venture-innobiz" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/venture-innobiz" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1166,6 +1375,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/veterans-review" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/veterans-review" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/veterans-review" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/veterans-review" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/veterans-review" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1175,6 +1385,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-marriage" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-marriage" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1184,6 +1395,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-overseas-korean" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-overseas-korean" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1193,6 +1405,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-residence" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-residence" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-residence" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-residence" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-residence" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1202,6 +1415,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-usa" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-usa" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-usa" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-usa" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-usa" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1211,6 +1425,7 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-violation" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-violation" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-violation" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-violation" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-violation" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
@@ -1220,6 +1435,367 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-work" />
     <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-work" />
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-work" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-work" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-work" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/animal-business</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-business" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-business" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-business" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-business" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-business" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/animal-quasi-drug</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-quasi-drug" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-quasi-drug" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/animal-welfare</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/animal-welfare" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/animal-welfare" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/branch-liaison</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/branch-liaison" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/branch-liaison" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/column/</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/" />
+    <lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/column/fdi-company-setup-checklist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/column/fdi-company-setup-checklist" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/direct-production</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/direct-production" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/direct-production" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/direct-production" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/direct-production" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/direct-production" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/disability-registration</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/disability-registration" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/disability-registration" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/elderly-care</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/elderly-care" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/elderly-care" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/excellent-product</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/excellent-product" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/excellent-product" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/fdi-establishment</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/fdi-establishment" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/fdi-establishment" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/feed-manufacturing</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/feed-manufacturing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/feed-manufacturing" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/foreign-exchange</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-exchange" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-exchange" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/foreign-patient</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/foreign-patient" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/foreign-patient" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/g2b-registration</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/g2b-registration" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/g2b-registration" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/introduction</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/introduction" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/introduction" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/introduction" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/introduction" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/introduction" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/investment-immigration</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investment-immigration" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investment-immigration" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/investor-visa</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/investor-visa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/investor-visa" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/iso-certification</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/iso-certification" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/iso-certification" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/kahf</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/kahf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/kahf" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/kahf" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/kahf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/kahf" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/medical-corporation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-corporation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-corporation" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/medical-device</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/medical-device" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/medical-device" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/medical-device" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/medical-device" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/medical-device" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/national-cemetery</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-cemetery" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-cemetery" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/national-merit</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/national-merit" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/national-merit" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/national-merit" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/national-merit" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/national-merit" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/rnd-lab</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/rnd-lab" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/rnd-lab" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/sobujang-root</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/sobujang-root" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/sobujang-root" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/social-enterprise</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/social-enterprise" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/social-enterprise" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/venture-innobiz</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/venture-innobiz" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/venture-innobiz" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/veterans-review</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/veterans-review" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/veterans-review" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-marriage</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-marriage" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-marriage" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-overseas-korean</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-overseas-korean" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-overseas-korean" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-residence</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-residence" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-residence" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-usa</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-usa" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-usa" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-violation</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-violation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-violation" />
+    <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://iroom-admin.com/zh-tw/visa-work</loc>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://iroom-admin.com/visa-work" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://iroom-admin.com/en/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://iroom-admin.com/zh/visa-work" />
+    <xhtml:link rel="alternate" hreflang="zh-TW" href="https://iroom-admin.com/zh-tw/visa-work" />
     <xhtml:link rel="alternate" hreflang="ja" href="https://iroom-admin.com/ja/visa-work" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://iroom-admin.com/en/visa-work" />
     <lastmod>2026-12-03</lastmod><changefreq>monthly</changefreq><priority>0.8</priority>
