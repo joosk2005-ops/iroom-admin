@@ -328,7 +328,7 @@ $lis
             <a href="https://line.me/ti/p/SnYjJqZVzE" class="msg msg--line" data-qr="/assets/qr/line.png" target="_blank" rel="noopener">LINE</a>
           </div>
           <p class="cta__lang">$($L.ctaLang)</p>
-          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block">$($L.ctaButton) <span aria-hidden="true">→</span></a>
+          <a href="mailto:joosk1363@gmail.com" class="btn btn--gold btn--block" data-consult>$($L.ctaButton) <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -393,6 +393,7 @@ $alternates
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="/js/analytics.js"></script>
   <title>$fullTitle</title>
   <meta name="description" content="$($meta.description)" />
 $seo
