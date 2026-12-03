@@ -35,7 +35,7 @@ $langs = [ordered]@{
   }
   en = @{
     dir = 'en'; label = 'English'; btn = 'EN'; htmlLang = 'en'; ogLocale = 'en_US'
-    siteName = 'IROOM Administrative Office'; home = 'Home'
+    siteName = 'IROOM Administrative Office'; titleSuffix = 'IROOM Korea'; home = 'Home'
     telText = '+82-10-2518-1363'; ctaButton = 'Request a Free Consultation Online'
     groupNames = @{ investment = 'Foreign Investment & FX'; animal = 'Animal Licensing'; immigration = 'Immigration & Visa'; healthcare = 'Healthcare & Care'; welfare = 'Veterans & Welfare'; corporate = 'Corporate Affairs' }
     groupAria  = @{ investment = 'Foreign investment & FX services'; animal = 'Animal licensing services'; immigration = 'Immigration & visa services'; healthcare = 'Healthcare & care services'; welfare = 'Veterans & welfare services'; corporate = 'Corporate affairs services' }
@@ -52,7 +52,7 @@ $langs = [ordered]@{
   }
   zh = @{
     dir = 'zh'; label = '中文'; btn = 'CN'; htmlLang = 'zh-CN'; ogLocale = 'zh_CN'
-    siteName = 'IROOM 行政士事务所'; home = '首页'
+    siteName = 'IROOM 行政士事务所'; titleSuffix = 'IROOM 韩国行政士'; home = '首页'
     telText = '+82-10-2518-1363'; ctaButton = '在线免费咨询'
     extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
     groupNames = @{ investment = '外商投资·外汇'; animal = '动物相关许可'; immigration = '出入境·签证'; healthcare = '医疗·养老'; welfare = '报勋·福利'; corporate = '企业行政' }
@@ -70,7 +70,7 @@ $langs = [ordered]@{
   }
   ja = @{
     dir = 'ja'; label = '日本語'; btn = 'JP'; htmlLang = 'ja'; ogLocale = 'ja_JP'
-    siteName = 'IROOM 行政士事務所'; home = 'ホーム'
+    siteName = 'IROOM 行政士事務所'; titleSuffix = 'IROOM 韓国行政士'; home = 'ホーム'
     telText = '+82-10-2518-1363'; ctaButton = 'オンライン無料相談'
     extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
     groupNames = @{ investment = '外国人投資・外為'; animal = '動物関連許認可'; immigration = '出入国・ビザ'; healthcare = '医療・介護'; welfare = '報勲・福祉'; corporate = '法人行政' }
@@ -125,16 +125,27 @@ function Set-LangSwitch([string]$html, [string]$cur, [string]$slug) {
   return $html
 }
 
-# hreflang: 이 페이지가 있는 언어들 + x-default(한국어)
+# x-default: 해당 언어가 없는 방문자에게 보여줄 페이지 (영어 우선, 없으면 한국어)
+function Get-DefaultCode([string]$slug) { $(if (Test-PageExists 'en' $slug) { 'en' } else { 'ko' }) }
+
+# hreflang: 이 페이지가 있는 언어들 + x-default
 function Get-Alternates([string]$slug) {
   $lines = @(foreach ($code in $langs.Keys) {
     if (Test-PageExists $code $slug) { "  <link rel=`"alternate`" hreflang=`"$($langs[$code].htmlLang)`" href=`"$(Get-PageUrl $code $slug)`" />" }
   })
-  $lines += "  <link rel=`"alternate`" hreflang=`"x-default`" href=`"$(Get-PageUrl 'ko' $slug)`" />"
+  $lines += "  <link rel=`"alternate`" hreflang=`"x-default`" href=`"$(Get-PageUrl (Get-DefaultCode $slug) $slug)`" />"
   return ($lines -join "`n")
 }
 
+# 마지막 수정일: 원본 파일의 마지막 커밋 날짜 (커밋 전이면 오늘)
+function Get-LastMod([string]$file) {
+  $d = (git -C $root log -1 --format=%cs -- $file 2>$null)
+  $changed = (git -C $root status --porcelain -- $file 2>$null)
+  if (-not $d -or $changed) { (Get-Date).ToString('yyyy-MM-dd') } else { $d }
+}
+
 $sitemapUrls = @()
+$sitemapInfo = @{}   # url -> @{ code; slug; lastmod }
 
 foreach ($code in $langs.Keys) {
   $L = $langs[$code]
@@ -148,6 +159,7 @@ foreach ($code in $langs.Keys) {
   $index = Set-LangSwitch $index $code ''
   [IO.File]::WriteAllText($shellFile, $index, $utf8)
   $sitemapUrls += (Get-PageUrl $code '')
+  $sitemapInfo[(Get-PageUrl $code '')] = @{ code = $code; slug = ''; lastmod = (Get-LastMod $shellFile) }
 
   $shellStart = $index.IndexOf('  <!-- 이룸 마크')
   $mainStart  = $index.IndexOf('  <main>')
@@ -215,7 +227,8 @@ $lis
 
     # ---- 검색엔진 · 공유용 정보 ----
     $url = Get-PageUrl $code $slug
-    $fullTitle = "$($meta.title) | $($L.siteName)"
+    $suffix = $(if ($L.titleSuffix) { $L.titleSuffix } else { $L.siteName })
+    $fullTitle = "$($meta.title) | $suffix"
     $robots = $(if ($meta.robots) { $meta.robots } else { 'index, follow' })
     $crumbs = @(@{ n = $L.home; u = (Get-PageUrl $code '') })
     if ($meta.group -and $L.groupNames[$meta.group]) { $crumbs += @{ n = $L.groupNames[$meta.group]; u = "$site$prefix/#$($meta.group)" } }
@@ -223,6 +236,13 @@ $lis
     $pos = 0
     $crumbJson = ($crumbs | ForEach-Object { $pos++; "{`"@type`":`"ListItem`",`"position`":$pos,`"name`":`"$(($_.n -replace '&amp;','&') -replace '"','\"')`",`"item`":`"$($_.u)`"}" }) -join ','
     $alternates = $(if ($slug -ne '404') { Get-Alternates $slug } else { '' })
+    # 업무 페이지: 이 페이지가 설명하는 서비스와 제공 사무소 (검색엔진용)
+    $jsonStr = { param($s) (($s -replace '<br\s*/?>',' ' -replace '&amp;','&' -replace '&quot;','"') -replace '\\','\\' -replace '"','\"') }
+    $serviceLd = ''
+    if ($meta.group) {
+      $svcName = & $jsonStr $L.names[$slug]
+      $serviceLd = "`n  <script type=`"application/ld+json`">{`"@context`":`"https://schema.org`",`"@type`":`"Service`",`"name`":`"$(& $jsonStr $meta.title)`",`"serviceType`":`"$svcName`",`"description`":`"$(& $jsonStr $meta.description)`",`"url`":`"$url`",`"inLanguage`":`"$($L.htmlLang)`",`"areaServed`":{`"@type`":`"Country`",`"name`":`"South Korea`"},`"provider`":{`"@type`":`"LegalService`",`"@id`":`"$site/#office`",`"name`":`"$(& $jsonStr $L.siteName)`",`"url`":`"$(Get-PageUrl $code '')`",`"telephone`":`"+82-10-2518-1363`",`"address`":{`"@type`":`"PostalAddress`",`"streetAddress`":`"Room 311, Dongan Plaza Bldg., 175 Simin-daero`",`"addressLocality`":`"Dongan-gu, Anyang-si`",`"addressRegion`":`"Gyeonggi-do`",`"postalCode`":`"14048`",`"addressCountry`":`"KR`"}}}</script>"
+    }
     $seo = @"
   <meta name="robots" content="$robots" />
   <link rel="canonical" href="$url" />
@@ -244,9 +264,12 @@ $alternates
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
   <meta name="theme-color" content="#09111e" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[$crumbJson]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[$crumbJson]}</script>$serviceLd
 "@
-    if ($slug -ne '404') { $sitemapUrls += $url }
+    if ($slug -ne '404') {
+      $sitemapUrls += $url
+      $sitemapInfo[$url] = @{ code = $code; slug = $slug; lastmod = (Get-LastMod $_.FullName) }
+    }
 
     $head = @"
 <!DOCTYPE html>
@@ -277,13 +300,18 @@ $($L.extraHead)
 }
 
 # ---- 사이트맵 (sitemap.xml) ----
-$today = (Get-Date).ToString('yyyy-MM-dd')
+# 각 주소마다 다른 언어 주소(hreflang)를 함께 적어 구글이 언어별 페이지를 묶어 이해하도록 함
 $entries = $sitemapUrls | Sort-Object -Unique | ForEach-Object {
+  $info = $sitemapInfo[$_]
   $isHome = $_ -match '/$'
   $freq = $(if ($isHome) { 'weekly' } else { 'monthly' })
-  $prio = $(if ($_ -eq "$site/") { '1.0' } elseif ($isHome) { '0.9' } else { '0.8' })
-  "  <url><loc>$_</loc><lastmod>$today</lastmod><changefreq>$freq</changefreq><priority>$prio</priority></url>"
+  $prio = $(if ($isHome) { '1.0' } else { '0.8' })
+  $alts = @(foreach ($c in $langs.Keys) {
+    if (Test-PageExists $c $info.slug) { "    <xhtml:link rel=`"alternate`" hreflang=`"$($langs[$c].htmlLang)`" href=`"$(Get-PageUrl $c $info.slug)`" />" }
+  })
+  $alts += "    <xhtml:link rel=`"alternate`" hreflang=`"x-default`" href=`"$(Get-PageUrl (Get-DefaultCode $info.slug) $info.slug)`" />"
+  "  <url>`n    <loc>$_</loc>`n" + ($alts -join "`n") + "`n    <lastmod>$($info.lastmod)</lastmod><changefreq>$freq</changefreq><priority>$prio</priority>`n  </url>"
 }
-$xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" + ($entries -join "`n") + "`n</urlset>`n"
+$xml = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`" xmlns:xhtml=`"http://www.w3.org/1999/xhtml`">`n" + ($entries -join "`n") + "`n</urlset>`n"
 [IO.File]::WriteAllText((Join-Path $root 'sitemap.xml'), $xml, $utf8)
 Write-Host "built sitemap.xml ($(@($entries).Count) urls)"
