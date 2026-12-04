@@ -3,74 +3,95 @@
 <head>
 <meta charset="utf-8" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gothic+A1:wght@500;600;700;800&display=swap" rel="stylesheet" />
 <style>
-  :root { --navy:#09111e; --navy-soft:#121c2e; --gold:#c6a463; --gold-light:#e0c58a; --ivory:#faf8f4; }
+  /* 실무 편람 + 색인 탭: 분야마다 한 가지 색, 타이틀·위젯·카테고리에서 같은 의미 */
+  :root {
+    --ink:#121316; --ink-2:#3a3d44; --paper:#ffffff; --rule:#121316;
+    --visa:#c4361f;    /* 출입국·비자: 주홍 */
+    --permit:#17704a;  /* 인·허가: 초록 */
+    --cert:#1d47a6;    /* 기업인증: 코발트 */
+    --bohun:#e2a21b;   /* 국가보훈·안장: 황토 */
+    --bohun-ink:#2b1e00;
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:#ddd; font-family:"Noto Sans KR",sans-serif; margin:0; position:relative; width:1500px; height:720px; overflow:hidden; }
-  .shot { position:absolute; left:1000px; }
+  body { background:#d9d9d6; font-family:"Gothic A1",sans-serif; color:var(--ink); position:relative; width:1500px; height:720px; overflow:hidden; font-variant-numeric:tabular-nums; }
+  .shot { position:absolute; left:1010px; }
   #title.shot { left:0; top:0; }
 
   /* 타이틀 966 x 320 */
-  #title { position:relative; width:966px; height:320px; overflow:hidden; color:var(--ivory);
-    background: radial-gradient(circle at 85% 10%, rgba(198,164,99,.18), transparent 45%), linear-gradient(135deg,#0d1828 0%, var(--navy) 60%, #060b14 100%); }
-  #title .frame { position:absolute; inset:14px; border:1px solid rgba(198,164,99,.35); }
-  #title .left { position:absolute; left:56px; top:48px; width:470px; }
-  #title .eyebrow { font-family:"Cormorant Garamond",serif; letter-spacing:.32em; font-size:14px; color:var(--gold); }
-  #title h1 { font-family:"Noto Serif KR",serif; font-weight:700; font-size:46px; letter-spacing:-.01em; margin-top:10px; }
-  #title h1 span { color:var(--gold-light); }
-  #title .tag { font-size:16px; color:rgba(250,248,244,.82); margin-top:12px; line-height:1.55; }
-  #title .badge { display:inline-block; margin-top:20px; padding:8px 14px; border:1px solid rgba(198,164,99,.6); color:var(--gold-light); font-size:13.5px; letter-spacing:.02em; }
-  #title .right { position:absolute; right:52px; top:34px; width:330px; }
-  #title .pillar { padding:9px 0 9px 18px; border-left:2px solid var(--gold); margin-bottom:8px; background:linear-gradient(90deg, rgba(198,164,99,.10), transparent); }
-  #title .pillar b { display:block; font-family:"Noto Serif KR",serif; font-size:18px; color:#fff; }
-  #title .pillar small { display:block; font-size:12.5px; color:rgba(250,248,244,.7); margin-top:4px; }
-  #title .bar { position:absolute; left:14px; right:14px; bottom:14px; height:44px; background:rgba(198,164,99,.12); border-top:1px solid rgba(198,164,99,.35);
-    display:flex; align-items:center; justify-content:center; gap:28px; font-size:14px; color:var(--ivory); }
-  #title .bar i { font-style:normal; color:var(--gold); margin-right:6px; }
+  #title { width:966px; height:320px; background:var(--paper); position:relative; overflow:hidden; }
+  #title .name { position:absolute; left:48px; top:34px; font-family:"Black Han Sans",sans-serif; font-size:58px; line-height:1; letter-spacing:-.01em; }
+  #title .lede { position:absolute; left:50px; top:106px; font-size:16px; font-weight:600; color:var(--ink-2); letter-spacing:-.02em; }
+  #title .index { position:absolute; left:48px; top:152px; display:grid; grid-template-columns:repeat(3, 250px); column-gap:24px; }
+  #title .col { border-top:4px solid; padding-top:10px; }
+  #title .col h2 { font-size:16px; font-weight:800; letter-spacing:-.02em; margin-bottom:7px; }
+  #title .col p { font-size:12.5px; font-weight:500; color:var(--ink-2); line-height:1.62; letter-spacing:-.02em; }
+  #title .c-visa { border-color:var(--visa); } #title .c-visa h2 { color:var(--visa); }
+  #title .c-permit { border-color:var(--permit); } #title .c-permit h2 { color:var(--permit); }
+  #title .c-cert { border-color:var(--cert); } #title .c-cert h2 { color:var(--cert); }
+  #title .colophon { position:absolute; left:48px; right:96px; bottom:20px; border-top:1px solid var(--rule); padding-top:9px; display:flex; gap:0; font-size:12.5px; font-weight:600; color:var(--ink); letter-spacing:-.01em; white-space:nowrap; }
+  #title .colophon span + span::before { content:""; display:inline-block; width:1px; height:10px; background:#9a9ca2; margin:0 11px; vertical-align:-1px; }
+  #title .colophon b { font-weight:800; }
+  /* 책 앞마구리에 붙은 색인 탭 */
+  #title .tabs { position:absolute; right:0; top:26px; width:62px; }
+  #title .tab { height:58px; margin-bottom:8px; border-radius:7px 0 0 7px; color:#fff; font-size:13px; font-weight:800; display:flex; align-items:center; justify-content:center; letter-spacing:-.02em; }
+  #title .tab:nth-child(1) { background:var(--visa); }
+  #title .tab:nth-child(2) { background:var(--permit); margin-right:0; }
+  #title .tab:nth-child(3) { background:var(--cert); }
+  #title .tab:nth-child(4) { background:var(--bohun); color:var(--bohun-ink); }
 
-  /* 위젯 버튼 170 x 46 */
-  .btn { width:170px; height:46px; display:flex; align-items:center; gap:10px; padding:0 14px; font-size:14px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
-  .btn .ic { width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; flex:none; }
-  .btn small { display:block; font-size:11px; font-weight:500; opacity:.8; margin-top:1px; }
-  .dark { background:var(--navy); color:#fff; } .dark .ic { background:var(--gold); color:var(--navy); }
-  .gold { background:var(--gold); color:var(--navy); } .gold .ic { background:var(--navy); color:var(--gold); }
-  .kakao { background:#fee500; color:#191600; } .kakao .ic { background:#191600; color:#fee500; }
-  .line { background:#fff; color:var(--navy); border:1px solid #d8d2c4; } .line .ic { background:var(--ivory); color:var(--gold); border:1px solid var(--gold); }
-  .head { width:170px; height:38px; background:var(--navy); color:var(--gold-light); font-family:"Noto Serif KR",serif; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; letter-spacing:.06em; border-bottom:2px solid var(--gold); }
+  /* 위젯: 머리 170 x 38, 버튼 170 x 46 */
+  .head { width:170px; height:38px; background:var(--paper); border-bottom:3px solid var(--rule); display:flex; align-items:flex-end; padding:0 2px 7px; font-size:15px; font-weight:800; letter-spacing:-.02em; }
+  .btn { width:170px; height:46px; display:flex; align-items:center; justify-content:space-between; padding:0 12px 0 13px; }
+  .btn .t { font-size:14px; font-weight:800; letter-spacing:-.03em; line-height:1.15; white-space:nowrap; }
+  .btn .t small { display:block; font-size:11px; font-weight:600; letter-spacing:-.01em; margin-top:2px; opacity:.86; }
+  .btn svg { width:16px; height:16px; flex:none; }
+  .call { background:var(--ink); color:#fff; }
+  .kakao { background:#fee500; color:#191600; }
+  .home { background:var(--paper); color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink); }
+  .visa { background:var(--visa); color:#fff; }
+  .permit { background:var(--permit); color:#fff; }
+  .cert { background:var(--cert); color:#fff; }
+  .bohun { background:var(--bohun); color:var(--bohun-ink); }
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="arrow" viewBox="0 0 16 16"><path d="M3 8h9.5M8.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/></symbol>
+    <symbol id="phone" viewBox="0 0 16 16"><path d="M5.2 1.8 3 2.4c-.6 2.9.4 6 2.7 8.3 2.3 2.3 5.4 3.3 8.3 2.7l.6-2.2-3-1.6-1.4 1.3c-1.3-.5-2.6-1.8-3.1-3.1l1.3-1.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+    <symbol id="chat" viewBox="0 0 16 16"><path d="M8 2.2c3.6 0 6.3 2.1 6.3 4.8S11.6 11.8 8 11.8c-.6 0-1.2 0-1.7-.2L3.2 13.6l.8-3C2.6 9.7 1.7 8.4 1.7 7c0-2.7 2.7-4.8 6.3-4.8z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  </defs>
+</svg>
+
 <div class="shot" id="title">
-  <div class="frame"></div>
-  <div class="left">
-    <div class="eyebrow">IROOM ADMINISTRATIVE OFFICE</div>
-    <h1>행정사사무소 <span>이룸</span></h1>
-    <p class="tag">법무부 출입국·외국인정책본부 출신 주상규 행정사가<br />상담부터 신청까지 직접 진행합니다.</p>
-    <div class="badge">법무부 등록 출입국민원 대행기관 · 25-AS-RG-013</div>
+  <div class="name">행정사사무소 이룸</div>
+  <p class="lede">법무부 출입국·외국인정책본부 출신 주상규 행정사가 상담부터 신청까지 직접 진행합니다.</p>
+  <div class="index">
+    <div class="col c-visa"><h2>출입국·비자</h2><p>외국인 초청 · 체류자격 변경 · 체류기간 연장<br />영주권 · 귀화 · 외국인투자법인 설립과 D-8</p></div>
+    <div class="col c-permit"><h2>인·허가</h2><p>식약처 의약외품 · 화장품 · 의료기기<br />검역본부 동물용의약품 · 동물생산·판매업</p></div>
+    <div class="col c-cert"><h2>기업인증</h2><p>나라장터 등록 · 직접생산확인<br />우수조달물품 · 벤처·이노비즈 · ISO</p></div>
   </div>
-  <div class="right">
-    <div class="pillar"><b>출입국 · 비자</b><small>초청 · 체류자격 변경 · 연장 · 영주권 · 귀화</small></div>
-    <div class="pillar"><b>외국인투자 · 외국환</b><small>법인 설립 · D-8 비자 · 지점 · 외국환 신고</small></div>
-    <div class="pillar"><b>인허가</b><small>식약처 · 농림축산검역본부 · 동물 영업 허가</small></div>
+  <div class="colophon">
+    <span>대표 행정사 <b>주상규</b></span>
+    <span>법무부 등록 출입국민원 대행기관 25-AS-RG-013</span>
+    <span>안양 범계역 4번 출구</span>
+    <span>전화 <b>010-2518-1363</b></span>
+    <span>iroom-admin.com</span>
   </div>
-  <div class="bar">
-    <span><i>TEL</i>010-2518-1363</span>
-    <span><i>KAKAO</i>카카오톡 상담</span>
-    <span><i>WEB</i>iroom-admin.com</span>
-    <span><i>MAP</i>안양 범계역 4번 출구</span>
-  </div>
+  <div class="tabs"><div class="tab">비자</div><div class="tab">인허가</div><div class="tab">인증</div><div class="tab">보훈</div></div>
 </div>
 
 <div class="shot" id="head-contact" style="top:0px"><div class="head">상담 문의</div></div>
-<div class="shot" id="btn-call" style="top:50px"><div class="btn dark"><span class="ic">☎</span><span>전화 상담<small>010-2518-1363</small></span></div></div>
-<div class="shot" id="btn-kakao" style="top:110px"><div class="btn kakao"><span class="ic">K</span><span>카카오톡 상담<small>오픈채팅 바로가기</small></span></div></div>
-<div class="shot" id="btn-home" style="top:170px"><div class="btn gold"><span class="ic">W</span><span>공식 홈페이지<small>iroom-admin.com</small></span></div></div>
+<div class="shot" id="btn-call" style="top:50px"><div class="btn call"><span class="t">전화 상담<small>010-2518-1363</small></span><svg><use href="#phone"/></svg></div></div>
+<div class="shot" id="btn-kakao" style="top:110px"><div class="btn kakao"><span class="t">카카오톡 상담<small>오픈채팅으로 문의</small></span><svg><use href="#chat"/></svg></div></div>
+<div class="shot" id="btn-home" style="top:170px"><div class="btn home"><span class="t">공식 홈페이지<small>iroom-admin.com</small></span><svg><use href="#arrow"/></svg></div></div>
 
 <div class="shot" id="head-work" style="top:240px"><div class="head">업무 바로가기</div></div>
-<div class="shot" id="btn-visa" style="top:290px"><div class="btn line"><span class="ic">01</span><span>출입국·비자 업무</span></div></div>
-<div class="shot" id="btn-permit" style="top:350px"><div class="btn line"><span class="ic">02</span><span>인·허가 업무</span></div></div>
-<div class="shot" id="btn-cert" style="top:410px"><div class="btn line"><span class="ic">03</span><span>기업인증 업무</span></div></div>
-<div class="shot" id="btn-bohun" style="top:470px"><div class="btn line"><span class="ic">04</span><span>국가보훈·안장</span></div></div>
+<div class="shot" id="btn-visa" style="top:290px"><div class="btn visa"><span class="t">출입국·비자<small>초청 · 변경 · 영주 · 귀화</small></span><svg><use href="#arrow"/></svg></div></div>
+<div class="shot" id="btn-permit" style="top:350px"><div class="btn permit"><span class="t">인·허가<small>식약처 · 검역본부</small></span><svg><use href="#arrow"/></svg></div></div>
+<div class="shot" id="btn-cert" style="top:410px"><div class="btn cert"><span class="t">기업인증<small>나라장터 · 우수조달 · ISO</small></span><svg><use href="#arrow"/></svg></div></div>
+<div class="shot" id="btn-bohun" style="top:470px"><div class="btn bohun"><span class="t">국가보훈·안장<small>보훈 · 안장 신청</small></span><svg><use href="#arrow"/></svg></div></div>
 </body>
 </html>
