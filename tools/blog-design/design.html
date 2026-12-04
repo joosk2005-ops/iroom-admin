@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&family=Noto+Sans+KR:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root { --navy:#09111e; --navy-soft:#121c2e; --gold:#c6a463; --gold-light:#e0c58a; --ivory:#faf8f4; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:#ddd; font-family:"Noto Sans KR",sans-serif; margin:0; position:relative; width:1500px; height:720px; overflow:hidden; }
+  .shot { position:absolute; left:1000px; }
+  #title.shot { left:0; top:0; }
+
+  /* 타이틀 966 x 320 */
+  #title { position:relative; width:966px; height:320px; overflow:hidden; color:var(--ivory);
+    background: radial-gradient(circle at 85% 10%, rgba(198,164,99,.18), transparent 45%), linear-gradient(135deg,#0d1828 0%, var(--navy) 60%, #060b14 100%); }
+  #title .frame { position:absolute; inset:14px; border:1px solid rgba(198,164,99,.35); }
+  #title .left { position:absolute; left:56px; top:48px; width:470px; }
+  #title .eyebrow { font-family:"Cormorant Garamond",serif; letter-spacing:.32em; font-size:14px; color:var(--gold); }
+  #title h1 { font-family:"Noto Serif KR",serif; font-weight:700; font-size:46px; letter-spacing:-.01em; margin-top:10px; }
+  #title h1 span { color:var(--gold-light); }
+  #title .tag { font-size:16px; color:rgba(250,248,244,.82); margin-top:12px; line-height:1.55; }
+  #title .badge { display:inline-block; margin-top:20px; padding:8px 14px; border:1px solid rgba(198,164,99,.6); color:var(--gold-light); font-size:13.5px; letter-spacing:.02em; }
+  #title .right { position:absolute; right:52px; top:34px; width:330px; }
+  #title .pillar { padding:9px 0 9px 18px; border-left:2px solid var(--gold); margin-bottom:8px; background:linear-gradient(90deg, rgba(198,164,99,.10), transparent); }
+  #title .pillar b { display:block; font-family:"Noto Serif KR",serif; font-size:18px; color:#fff; }
+  #title .pillar small { display:block; font-size:12.5px; color:rgba(250,248,244,.7); margin-top:4px; }
+  #title .bar { position:absolute; left:14px; right:14px; bottom:14px; height:44px; background:rgba(198,164,99,.12); border-top:1px solid rgba(198,164,99,.35);
+    display:flex; align-items:center; justify-content:center; gap:28px; font-size:14px; color:var(--ivory); }
+  #title .bar i { font-style:normal; color:var(--gold); margin-right:6px; }
+
+  /* 위젯 버튼 170 x 46 */
+  .btn { width:170px; height:46px; display:flex; align-items:center; gap:10px; padding:0 14px; font-size:14px; font-weight:700; letter-spacing:-.02em; white-space:nowrap; }
+  .btn .ic { width:24px; height:24px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:12px; flex:none; }
+  .btn small { display:block; font-size:11px; font-weight:500; opacity:.8; margin-top:1px; }
+  .dark { background:var(--navy); color:#fff; } .dark .ic { background:var(--gold); color:var(--navy); }
+  .gold { background:var(--gold); color:var(--navy); } .gold .ic { background:var(--navy); color:var(--gold); }
+  .kakao { background:#fee500; color:#191600; } .kakao .ic { background:#191600; color:#fee500; }
+  .line { background:#fff; color:var(--navy); border:1px solid #d8d2c4; } .line .ic { background:var(--ivory); color:var(--gold); border:1px solid var(--gold); }
+  .head { width:170px; height:38px; background:var(--navy); color:var(--gold-light); font-family:"Noto Serif KR",serif; font-size:14px; font-weight:700; display:flex; align-items:center; justify-content:center; letter-spacing:.06em; border-bottom:2px solid var(--gold); }
+</style>
+</head>
+<body>
+<div class="shot" id="title">
+  <div class="frame"></div>
+  <div class="left">
+    <div class="eyebrow">IROOM ADMINISTRATIVE OFFICE</div>
+    <h1>행정사사무소 <span>이룸</span></h1>
+    <p class="tag">법무부 출입국·외국인정책본부 출신 주상규 행정사가<br />상담부터 신청까지 직접 진행합니다.</p>
+    <div class="badge">법무부 등록 출입국민원 대행기관 · 25-AS-RG-013</div>
+  </div>
+  <div class="right">
+    <div class="pillar"><b>출입국 · 비자</b><small>초청 · 체류자격 변경 · 연장 · 영주권 · 귀화</small></div>
+    <div class="pillar"><b>외국인투자 · 외국환</b><small>법인 설립 · D-8 비자 · 지점 · 외국환 신고</small></div>
+    <div class="pillar"><b>인허가</b><small>식약처 · 농림축산검역본부 · 동물 영업 허가</small></div>
+  </div>
+  <div class="bar">
+    <span><i>TEL</i>010-2518-1363</span>
+    <span><i>KAKAO</i>카카오톡 상담</span>
+    <span><i>WEB</i>iroom-admin.com</span>
+    <span><i>MAP</i>안양 범계역 4번 출구</span>
+  </div>
+</div>
+
+<div class="shot" id="head-contact" style="top:0px"><div class="head">상담 문의</div></div>
+<div class="shot" id="btn-call" style="top:50px"><div class="btn dark"><span class="ic">☎</span><span>전화 상담<small>010-2518-1363</small></span></div></div>
+<div class="shot" id="btn-kakao" style="top:110px"><div class="btn kakao"><span class="ic">K</span><span>카카오톡 상담<small>오픈채팅 바로가기</small></span></div></div>
+<div class="shot" id="btn-home" style="top:170px"><div class="btn gold"><span class="ic">W</span><span>공식 홈페이지<small>iroom-admin.com</small></span></div></div>
+
+<div class="shot" id="head-work" style="top:240px"><div class="head">업무 바로가기</div></div>
+<div class="shot" id="btn-visa" style="top:290px"><div class="btn line"><span class="ic">01</span><span>출입국·비자 업무</span></div></div>
+<div class="shot" id="btn-permit" style="top:350px"><div class="btn line"><span class="ic">02</span><span>인·허가 업무</span></div></div>
+<div class="shot" id="btn-cert" style="top:410px"><div class="btn line"><span class="ic">03</span><span>기업인증 업무</span></div></div>
+<div class="shot" id="btn-bohun" style="top:470px"><div class="btn line"><span class="ic">04</span><span>국가보훈·안장</span></div></div>
+</body>
+</html>
