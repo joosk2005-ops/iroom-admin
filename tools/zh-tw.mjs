@@ -48,7 +48,8 @@ const alts = [['ko', '/'], ['en', '/en/'], ['zh-CN', '/zh/'], ['zh-TW', '/zh-tw/
 for (const d of ['', 'en', 'zh', 'zh-tw', 'ja']) {
   const f = path.join(root, d, 'index.html');
   const h = fs.readFileSync(f, 'utf8');
-  const out = h.replace(/(  <link rel="alternate" hreflang="[^"]+" href="[^"]+" \/>\n)+/, alts + '\n');
+  const eol = h.includes('\r\n') ? '\r\n' : '\n'; // Windows(CRLF) 체크아웃에서도 맞도록
+  const out = h.replace(/(  <link rel="alternate" hreflang="[^"]+" href="[^"]+" \/>\r?\n)+/, alts.replace(/\n/g, eol) + eol);
   if (out !== h) fs.writeFileSync(f, out);
 }
 console.log(`zh-tw: ${n} pages + index`);
