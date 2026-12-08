@@ -379,7 +379,7 @@ $alternates
   <link rel="icon" type="image/png" sizes="48x48" href="/assets/favicon-48.png" />
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
   <link rel="manifest" href="/site.webmanifest" />
-  <meta name="theme-color" content="#09111e" />
+  <meta name="theme-color" content="#ffffff" />
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[$crumbJson]}</script>$serviceLd
 "@
     if ($slug -ne '404') {
