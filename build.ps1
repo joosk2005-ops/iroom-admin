@@ -68,7 +68,7 @@ $langs = [ordered]@{
     authorName = '주상규 (Sang-kyu Joo)'; authorTitle = '行政士 (韩国法务部登记出入境民愿代办机构)'; colCtaTitle = '想了解适合您情况的答案？'; colCtaDesc = '专栏内容为一般性说明。具体要件和材料因个人情况而异，欢迎通过免费咨询确认。'
     ctaLang = '咨询语言：韩语 · 英语 (Korean · English)'; titleSuffix = 'IROOM 韩国行政士'; home = '首页'
     telText = '+82-10-2518-1363'; ctaButton = '在线免费咨询'
-    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
+    extraHead = ''
     groupNames = @{ investment = '外商投资·外汇'; animal = '动物相关许可'; immigration = '出入境·签证'; healthcare = '医疗·养老'; welfare = '报勋·福利'; corporate = '企业行政' }
     groupAria  = @{ investment = '外商投资·外汇业务'; animal = '动物相关许可业务'; immigration = '出入境·签证业务'; healthcare = '医疗·养老业务'; welfare = '报勋·福利业务'; corporate = '企业行政业务' }
     names = @{
@@ -89,7 +89,7 @@ $langs = [ordered]@{
     authorName = '주상규 (Sang-kyu Joo)'; authorTitle = '行政士 (韓國法務部登記出入境民願代辦機構)'; colCtaTitle = '想了解適合您情況的答案？'; colCtaDesc = '專欄內容為一般性說明。具體要件和材料因個人情況而異，歡迎通過免費諮詢確認。'
     ctaLang = '諮詢語言：韓語 · 英語 (Korean · English)'; titleSuffix = 'IROOM 韓國行政士'; home = '首頁'
     telText = '+82-10-2518-1363'; ctaButton = '線上免費諮詢'
-    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
+    extraHead = ''
     groupNames = @{ investment = '外商投資·外匯'; animal = '動物相關許可'; immigration = '出入境·簽證'; healthcare = '醫療·養老'; welfare = '報勳·福利'; corporate = '企業行政' }
     groupAria  = @{ investment = '外商投資·外匯業務'; animal = '動物相關許可業務'; immigration = '出入境·簽證業務'; healthcare = '醫療·養老業務'; welfare = '報勳·福利業務'; corporate = '企業行政業務' }
     names = @{
@@ -110,7 +110,7 @@ $langs = [ordered]@{
     authorName = 'チュ・サンギュ (주상규)'; authorTitle = '行政士 (韓国法務部登録 出入国民願代行機関)'; colCtaTitle = 'ご自身のケースについて知りたい方へ'; colCtaDesc = 'コラムは一般的なご案内です。具体的な要件や書類は状況によって異なりますので、無料相談でご確認ください。'
     ctaLang = 'ご相談言語：韓国語・英語 (Korean · English)'; titleSuffix = 'IROOM 韓国行政士'; home = 'ホーム'
     telText = '+82-10-2518-1363'; ctaButton = 'オンライン無料相談'
-    extraHead = '  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@600;700&display=swap" rel="stylesheet" media="print" onload="this.media=''all''" />'
+    extraHead = ''
     groupNames = @{ investment = '外国人投資・外為'; animal = '動物関連許認可'; immigration = '出入国・ビザ'; healthcare = '医療・介護'; welfare = '報勲・福祉'; corporate = '法人行政' }
     groupAria  = @{ investment = '外国人投資・外為業務'; animal = '動物関連許認可業務'; immigration = '出入国・ビザ業務'; healthcare = '医療・介護業務'; welfare = '報勲・福祉業務'; corporate = '法人行政業務' }
     names = @{
@@ -397,9 +397,6 @@ $alternates
   <title>$fullTitle</title>
   <meta name="description" content="$($meta.description)" />
 $seo
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
 $($L.extraHead)
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
